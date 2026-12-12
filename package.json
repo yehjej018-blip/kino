@@ -1,0 +1,14 @@
+{
+  "name": "kino-vdvoem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Что посмотреть вдвоём: свайп фильмов и сериалов, лайки в ссылке, совпадения. Чистый JS, PWA",
+  "scripts": {
+    "start": "python3 -m http.server 4174 --bind 127.0.0.1",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  },
+  "license": "MIT"
+}

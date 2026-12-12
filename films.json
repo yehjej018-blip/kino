@@ -1,0 +1,5373 @@
+[
+ {
+  "id": 1,
+  "type": "film",
+  "title": "Луна 2112",
+  "original": "Moon",
+  "year": 2009,
+  "country": "Великобритания, США",
+  "duration": 96,
+  "genres": [
+   "sf",
+   "mb",
+   "dr"
+  ],
+  "description": "Астронавт три года сидит один на станции на обратной стороне Луны, до конца контракта пара недель. И тут в разбитом луноходе он находит человека, которого тут быть не может.",
+  "wiki": "https://en.wikipedia.org/wiki/Moon_(2009_film)"
+ },
+ {
+  "id": 2,
+  "type": "film",
+  "title": "Связь",
+  "original": "Coherence",
+  "year": 2013,
+  "country": "США",
+  "duration": 87,
+  "genres": [
+   "sf",
+   "mb",
+   "th"
+  ],
+  "description": "Восемь друзей собрались на ужин в вечер, когда мимо Земли летит комета. Гаснет свет, и в соседнем доме почему-то идёт точно такой же ужин.",
+  "wiki": "https://en.wikipedia.org/wiki/Coherence_(film)"
+ },
+ {
+  "id": 3,
+  "type": "film",
+  "title": "Детонатор",
+  "original": "Primer",
+  "year": 2004,
+  "country": "США",
+  "duration": 77,
+  "genres": [
+   "sf",
+   "mb"
+  ],
+  "description": "Два инженера в гараже случайно собирают машину времени и сначала зарабатывают на бирже. Снято почти без денег, а голову ломает сильнее любого блокбастера.",
+  "wiki": "https://en.wikipedia.org/wiki/Primer_(film)"
+ },
+ {
+  "id": 4,
+  "type": "film",
+  "title": "Ведьма",
+  "original": "The Witch",
+  "year": 2015,
+  "country": "США, Канада",
+  "duration": 93,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "Семья пуритан в XVII веке уходит жить к краю леса, и у них пропадает младенец. Дальше страх, молитвы и козёл, на которого лучше не смотреть.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Witch_(2015_film)"
+ },
+ {
+  "id": 5,
+  "type": "film",
+  "title": "Реинкарнация",
+  "original": "Hereditary",
+  "year": 2018,
+  "country": "США",
+  "duration": 127,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "После похорон бабушки в семье начинает твориться то, что сначала похоже на горе, а потом совсем не на него. Один из самых жутких хорроров десятилетия, проверено.",
+  "wiki": "https://en.wikipedia.org/wiki/Hereditary_(film)"
+ },
+ {
+  "id": 6,
+  "type": "film",
+  "title": "Солнцестояние",
+  "original": "Midsommar",
+  "year": 2019,
+  "country": "США, Швеция",
+  "duration": 147,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "Пара на грани расставания едет с друзьями на летний праздник в шведскую деревню. Там светло круглые сутки, все в белом и улыбаются, и вот это пугает.",
+  "wiki": "https://en.wikipedia.org/wiki/Midsommar"
+ },
+ {
+  "id": 7,
+  "type": "film",
+  "title": "Маяк",
+  "original": "The Lighthouse",
+  "year": 2019,
+  "country": "США, Канада",
+  "duration": 109,
+  "genres": [
+   "ho",
+   "mb"
+  ],
+  "description": "Два смотрителя маяка застряли на скалистом острове в шторм, запасы кончаются, а выпивка нет. Чёрно-белый морской кошмар с Паттинсоном и Дефо, которые сходят с ума наперегонки.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Lighthouse_(2019_film)"
+ },
+ {
+  "id": 8,
+  "type": "film",
+  "title": "Из машины",
+  "original": "Ex Machina",
+  "year": 2014,
+  "country": "Великобритания",
+  "duration": 108,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "Программиста зовут на неделю в дом гениального миллиардера, чтобы проверить, есть ли у робота Авы сознание. Ава очень хочет ему понравиться, и это тревожит.",
+  "wiki": "https://ru.wikipedia.org/wiki/Из_машины"
+ },
+ {
+  "id": 9,
+  "type": "film",
+  "title": "Оно приходит за тобой",
+  "original": "It Follows",
+  "year": 2014,
+  "country": "США",
+  "duration": 100,
+  "genres": [
+   "ho"
+  ],
+  "description": "После свидания девушка узнаёт, что за ней теперь медленно идёт нечто, и оно никогда не остановится. Избавиться можно только одним способом, и он так себе.",
+  "wiki": "https://en.wikipedia.org/wiki/It_Follows"
+ },
+ {
+  "id": 10,
+  "type": "film",
+  "title": "Прочь",
+  "original": "Get Out",
+  "year": 2017,
+  "country": "США, Япония",
+  "duration": 104,
+  "genres": [
+   "ho",
+   "th"
+  ],
+  "description": "Парень едет знакомиться с родителями своей девушки, они либеральные и подчёркнуто милые. Слишком милые, а прислуга в доме ведёт себя очень странно.",
+  "wiki": "https://en.wikipedia.org/wiki/Get_Out"
+ },
+ {
+  "id": 11,
+  "type": "film",
+  "title": "Леди Бёрд",
+  "original": "Lady Bird",
+  "year": 2017,
+  "country": "США",
+  "duration": 93,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Последний школьный год девчонки из Сакраменто, которая сама дала себе имя и мечтает уехать куда подальше. Смешно и очень честно про ссоры с мамой.",
+  "wiki": "https://en.wikipedia.org/wiki/Lady_Bird_(film)"
+ },
+ {
+  "id": 12,
+  "type": "film",
+  "title": "Милая Фрэнсис",
+  "original": "Frances Ha",
+  "year": 2012,
+  "country": "США",
+  "duration": 86,
+  "genres": [
+   "co",
+   "dr",
+   "lo"
+  ],
+  "description": "Фрэнсис 27, она танцовщица без работы, без квартиры и без понимания, что дальше, зато с лучшей подругой. Чёрно-белое кино, после которого хочется бежать по улице под Боуи.",
+  "wiki": "https://en.wikipedia.org/wiki/Frances_Ha"
+ },
+ {
+  "id": 13,
+  "type": "film",
+  "title": "Проект «Флорида»",
+  "original": "The Florida Project",
+  "year": 2017,
+  "country": "США",
+  "duration": 115,
+  "genres": [
+   "dr"
+  ],
+  "description": "Лето шестилетней Муни в дешёвом мотеле у Диснейленда: мороженое, шалости и мама, которая едва сводит концы с концами. Яркое, как конфета, и щемящее.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Florida_Project"
+ },
+ {
+  "id": 14,
+  "type": "film",
+  "title": "Королевство полной луны",
+  "original": "Moonrise Kingdom",
+  "year": 2012,
+  "country": "США",
+  "duration": 95,
+  "genres": [
+   "co",
+   "lo",
+   "cz"
+  ],
+  "description": "Двенадцатилетние скаут и девочка из семьи на острове сбегают вместе, и их ищет весь остров. Уэс Андерсон в самом тёплом своём настроении.",
+  "wiki": "https://en.wikipedia.org/wiki/Moonrise_Kingdom"
+ },
+ {
+  "id": 15,
+  "type": "film",
+  "title": "Бесподобный мистер Фокс",
+  "original": "Fantastic Mr. Fox",
+  "year": 2009,
+  "country": "США",
+  "duration": 87,
+  "genres": [
+   "an",
+   "co",
+   "cz"
+  ],
+  "description": "Лис обещал жене завязать с налётами на курятники, но три злобных фермера рядом слишком соблазнительная цель. Кукольная анимация Уэса Андерсона, уютнее не бывает.",
+  "wiki": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+ },
+ {
+  "id": 16,
+  "type": "film",
+  "title": "Остров собак",
+  "original": "Isle of Dogs",
+  "year": 2018,
+  "country": "США, Германия",
+  "duration": 101,
+  "genres": [
+   "an",
+   "ad",
+   "co"
+  ],
+  "description": "В Японии будущего всех собак ссылают на остров-свалку, и мальчик угоняет самолёт, чтобы найти своего пса. Стая бродячих псов ему помогает, с ворчанием.",
+  "wiki": "https://en.wikipedia.org/wiki/Isle_of_Dogs_(film)"
+ },
+ {
+  "id": 17,
+  "type": "film",
+  "title": "Семейка Тененбаум",
+  "original": "The Royal Tenenbaums",
+  "year": 2001,
+  "country": "США",
+  "duration": 108,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Дети-вундеркинды выросли в неудачников, а их отец, который давно ушёл из семьи, решает вернуться. Повод он выбрал так себе.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Royal_Tenenbaums"
+ },
+ {
+  "id": 18,
+  "type": "film",
+  "title": "Зависнуть в Палм-Спрингс",
+  "original": "Palm Springs",
+  "year": 2020,
+  "country": "США",
+  "duration": 90,
+  "genres": [
+   "co",
+   "lo",
+   "mb"
+  ],
+  "description": "Найлз застрял в одном дне на чужой свадьбе и давно смирился. А потом в петлю случайно попадает подружка невесты, и ей это совсем не нравится.",
+  "wiki": "https://en.wikipedia.org/wiki/Palm_Springs_(2020_film)"
+ },
+ {
+  "id": 19,
+  "type": "film",
+  "title": "Славные парни",
+  "original": "The Nice Guys",
+  "year": 2016,
+  "country": "США",
+  "duration": 116,
+  "genres": [
+   "co",
+   "cr",
+   "de"
+  ],
+  "description": "Лос-Анджелес 70-х, громила по найму и непутёвый частный детектив вместе ищут пропавшую девушку. Гослинг и Кроу, и Гослинг тут смешнее, чем вы думаете.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Nice_Guys"
+ },
+ {
+  "id": 20,
+  "type": "film",
+  "title": "Охота на дикарей",
+  "original": "Hunt for the Wilderpeople",
+  "year": 2016,
+  "country": "Новая Зеландия",
+  "duration": 101,
+  "genres": [
+   "co",
+   "ad",
+   "cz"
+  ],
+  "description": "Трудный городской подросток и ворчливый дядька оказываются в лесах Новой Зеландии, и на них объявляют охоту. Тайка Вайтити до Голливуда, очень смешно и тепло.",
+  "wiki": "https://en.wikipedia.org/wiki/Hunt_for_the_Wilderpeople"
+ },
+ {
+  "id": 21,
+  "type": "film",
+  "title": "Реальные упыри",
+  "original": "What We Do in the Shadows",
+  "year": 2014,
+  "country": "Новая Зеландия",
+  "duration": 86,
+  "genres": [
+   "co",
+   "ho"
+  ],
+  "description": "Документалисты снимают будни четырёх вампиров, которые снимают квартиру в Веллингтоне. У них скандалы из-за немытой посуды и проблемы с входом в клубы без приглашения.",
+  "wiki": "https://en.wikipedia.org/wiki/What_We_Do_in_the_Shadows"
+ },
+ {
+  "id": 22,
+  "type": "film",
+  "title": "Приключения Паддингтона 2",
+  "original": "Paddington 2",
+  "year": 2017,
+  "country": "Великобритания, Франция",
+  "duration": 103,
+  "genres": [
+   "cz",
+   "co",
+   "ad"
+  ],
+  "description": "Медвежонок Паддингтон копит на подарок тётушке, а в итоге его по ошибке сажают в тюрьму. Где он, разумеется, всех перевоспитывает.",
+  "wiki": "https://ru.wikipedia.org/wiki/Приключения_Паддингтона_2"
+ },
+ {
+  "id": 23,
+  "type": "film",
+  "title": "Достать ножи",
+  "original": "Knives Out",
+  "year": 2019,
+  "country": "США",
+  "duration": 130,
+  "genres": [
+   "de",
+   "co"
+  ],
+  "description": "Знаменитого автора детективов находят мёртвым после его 85-летия, подозреваются все родственники. Расследует франтоватый сыщик Бенуа Блан с южным акцентом.",
+  "wiki": "https://en.wikipedia.org/wiki/Knives_Out"
+ },
+ {
+  "id": 24,
+  "type": "film",
+  "title": "Пленницы",
+  "original": "Prisoners",
+  "year": 2013,
+  "country": "США",
+  "duration": 153,
+  "genres": [
+   "th",
+   "de",
+   "dr"
+  ],
+  "description": "В День благодарения пропадают две маленькие девочки, а у отца одной из них лопается терпение, и он берёт дело в свои руки. Тяжёлый и очень напряжённый.",
+  "wiki": "https://en.wikipedia.org/wiki/Prisoners_(2013_film)"
+ },
+ {
+  "id": 25,
+  "type": "film",
+  "title": "Стрингер",
+  "original": "Nightcrawler",
+  "year": 2014,
+  "country": "США",
+  "duration": 117,
+  "genres": [
+   "th",
+   "cr"
+  ],
+  "description": "Лу Блум ездит ночами по Лос-Анджелесу и снимает аварии и убийства для утренних новостей. Чем страшнее кадр, тем дороже, и Лу быстро это понял.",
+  "wiki": "https://en.wikipedia.org/wiki/Nightcrawler_(film)"
+ },
+ {
+  "id": 26,
+  "type": "film",
+  "title": "Драйв",
+  "original": "Drive",
+  "year": 2011,
+  "country": "США",
+  "duration": 100,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "Молчаливый каскадёр подрабатывает водителем для грабителей и влюбляется в соседку. Неон, синтвейв и куртка со скорпионом.",
+  "wiki": "https://en.wikipedia.org/wiki/Drive_(2011_film)"
+ },
+ {
+  "id": 27,
+  "type": "film",
+  "title": "Враг",
+  "original": "Enemy",
+  "year": 2013,
+  "country": "Канада, Испания",
+  "duration": 90,
+  "genres": [
+   "mb",
+   "th"
+  ],
+  "description": "Преподаватель истории видит в фильме актёра, который выглядит точь-в-точь как он. Он находит двойника, и лучше бы не находил. Пауки прилагаются.",
+  "wiki": "https://en.wikipedia.org/wiki/Enemy_(2013_film)"
+ },
+ {
+  "id": 28,
+  "type": "film",
+  "title": "Прибытие",
+  "original": "Arrival",
+  "year": 2016,
+  "country": "США",
+  "duration": 116,
+  "genres": [
+   "sf",
+   "dr",
+   "mb"
+  ],
+  "description": "Над Землёй зависают двенадцать инопланетных кораблей, и лингвистку зовут понять, что хотят гости. Тихая и умная фантастика, которая бьёт в самое сердце.",
+  "wiki": "https://en.wikipedia.org/wiki/Arrival_(film)"
+ },
+ {
+  "id": 29,
+  "type": "film",
+  "title": "Аннигиляция",
+  "original": "Annihilation",
+  "year": 2018,
+  "country": "США, Великобритания",
+  "duration": 115,
+  "genres": [
+   "sf",
+   "ho",
+   "mb"
+  ],
+  "description": "Биолог идёт с отрядом в зону, накрытую переливающимся куполом, откуда до сих пор вернулся только её муж. И он вернулся странным.",
+  "wiki": "https://en.wikipedia.org/wiki/Annihilation_(film)"
+ },
+ {
+  "id": 30,
+  "type": "film",
+  "title": "Она",
+  "original": "Her",
+  "year": 2013,
+  "country": "США",
+  "duration": 126,
+  "genres": [
+   "lo",
+   "sf",
+   "dr"
+  ],
+  "description": "Одинокий парень, который пишет чужие любовные письма, влюбляется в голосового помощника. И, что самое неловкое, она отвечает взаимностью.",
+  "wiki": "https://en.wikipedia.org/wiki/Her_(2013_film)"
+ },
+ {
+  "id": 31,
+  "type": "film",
+  "title": "Перед рассветом",
+  "original": "Before Sunrise",
+  "year": 1995,
+  "country": "Австрия, США",
+  "duration": 97,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Американец и француженка знакомятся в поезде и сходят в Вене, чтобы провести вместе одну ночь до его самолёта. Просто гуляют и разговаривают, а оторваться невозможно.",
+  "wiki": "https://en.wikipedia.org/wiki/Before_Sunrise"
+ },
+ {
+  "id": 32,
+  "type": "film",
+  "title": "Маленькая мисс Счастье",
+  "original": "Little Miss Sunshine",
+  "year": 2006,
+  "country": "США",
+  "duration": 98,
+  "genres": [
+   "co",
+   "dr",
+   "cz"
+  ],
+  "description": "Очень странная семья на жёлтом разваливающемся микроавтобусе везёт младшую дочку на детский конкурс красоты. Каждый в машине переживает свой личный провал.",
+  "wiki": "https://en.wikipedia.org/wiki/Little_Miss_Sunshine"
+ },
+ {
+  "id": 33,
+  "type": "film",
+  "title": "Джуно",
+  "original": "Juno",
+  "year": 2007,
+  "country": "США",
+  "duration": 96,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Шестнадцатилетняя Джуно залетела от лучшего друга и решает сама найти ребёнку приёмных родителей. Остроумная, колючая и неожиданно трогательная.",
+  "wiki": "https://en.wikipedia.org/wiki/Juno_(film)"
+ },
+ {
+  "id": 34,
+  "type": "film",
+  "title": "Станционный смотритель",
+  "original": "The Station Agent",
+  "year": 2003,
+  "country": "США",
+  "duration": 88,
+  "genres": [
+   "dr",
+   "cz",
+   "co"
+  ],
+  "description": "Нелюдимый фанат поездов получает в наследство заброшенную станцию в глуши и мечтает, чтобы его оставили в покое. Соседи на это не согласны.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Station_Agent"
+ },
+ {
+  "id": 35,
+  "type": "film",
+  "title": "Трудности перевода",
+  "original": "Lost in Translation",
+  "year": 2003,
+  "country": "США, Япония",
+  "duration": 97,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Уставшая кинозвезда и молодая скучающая жена фотографа не могут уснуть в токийском отеле. Ничего особенного не происходит, но именно это и цепляет.",
+  "wiki": "https://en.wikipedia.org/wiki/Lost_in_Translation"
+ },
+ {
+  "id": 36,
+  "type": "film",
+  "title": "Патерсон",
+  "original": "Paterson",
+  "year": 2016,
+  "country": "США",
+  "duration": 113,
+  "genres": [
+   "dr",
+   "cz"
+  ],
+  "description": "Водитель автобуса по имени Патерсон в городе Патерсон пишет стихи в блокнот между рейсами. Неделя из его жизни, после которой хочется замедлиться.",
+  "wiki": "https://en.wikipedia.org/wiki/Paterson_(film)"
+ },
+ {
+  "id": 37,
+  "type": "film",
+  "title": "Выживут только любовники",
+  "original": "Only Lovers Left Alive",
+  "year": 2013,
+  "country": "Великобритания, Германия",
+  "duration": 123,
+  "genres": [
+   "lo",
+   "ho",
+   "dr"
+  ],
+  "description": "Вампиры Адам и Ева женаты несколько веков, он хандрит в Детройте, она читает книги в Танжере. Самый стильный и ленивый фильм про вампиров.",
+  "wiki": "https://ru.wikipedia.org/wiki/Выживут_только_любовники"
+ },
+ {
+  "id": 38,
+  "type": "film",
+  "title": "Зодиак",
+  "original": "Zodiac",
+  "year": 2007,
+  "country": "США",
+  "duration": 157,
+  "genres": [
+   "de",
+   "th",
+   "cr"
+  ],
+  "description": "Карикатурист газеты одержим письмами реального маньяка, который в 60-70-х держал в страхе Сан-Франциско. Финчер, дотошно и без дешёвых пугалок.",
+  "wiki": "https://en.wikipedia.org/wiki/Zodiac_(film)"
+ },
+ {
+  "id": 39,
+  "type": "film",
+  "title": "Исчезнувшая",
+  "original": "Gone Girl",
+  "year": 2014,
+  "country": "США",
+  "duration": 149,
+  "genres": [
+   "th",
+   "de"
+  ],
+  "description": "В день пятой годовщины свадьбы пропадает жена, и все, включая полицию и ТВ, всё больше подозревают мужа. Идеально для пары, обсуждать будете долго.",
+  "wiki": "https://en.wikipedia.org/wiki/Gone_Girl_(film)"
+ },
+ {
+  "id": 40,
+  "type": "film",
+  "title": "Подарок",
+  "original": "The Gift",
+  "year": 2015,
+  "country": "США, Австралия",
+  "duration": 108,
+  "genres": [
+   "th"
+  ],
+  "description": "Пара переезжает в новый дом, и муж встречает бывшего одноклассника, который начинает оставлять им подарки у двери. Сначала мило, потом не очень.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Gift_(2015_American_film)"
+ },
+ {
+  "id": 41,
+  "type": "film",
+  "title": "Зелёная комната",
+  "original": "Green Room",
+  "year": 2015,
+  "country": "США",
+  "duration": 94,
+  "genres": [
+   "th",
+   "ho"
+  ],
+  "description": "Панк-группа соглашается на концерт в баре для скинхедов в лесу и становится свидетелем того, чего видеть не стоило. Теперь они заперты в гримёрке.",
+  "wiki": "https://en.wikipedia.org/wiki/Green_Room_(film)"
+ },
+ {
+  "id": 42,
+  "type": "film",
+  "title": "Любой ценой",
+  "original": "Hell or High Water",
+  "year": 2016,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "cr",
+   "dr",
+   "th"
+  ],
+  "description": "Два брата грабят отделения одного банка в Техасе, чтобы спасти семейную ферму, а за ними едет старый рейнджер перед пенсией. Современный вестерн без пафоса.",
+  "wiki": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(film)"
+ },
+ {
+  "id": 43,
+  "type": "film",
+  "title": "Ветреная река",
+  "original": "Wind River",
+  "year": 2017,
+  "country": "США, Великобритания",
+  "duration": 107,
+  "genres": [
+   "de",
+   "th",
+   "cr"
+  ],
+  "description": "В снегах индейской резервации находят тело девушки, и охотник помогает молоденькой агентке ФБР во всём разобраться. Холодно во всех смыслах.",
+  "wiki": "https://en.wikipedia.org/wiki/Wind_River_(film)"
+ },
+ {
+  "id": 44,
+  "type": "film",
+  "title": "Убийца",
+  "original": "Sicario",
+  "year": 2015,
+  "country": "США",
+  "duration": 121,
+  "genres": [
+   "th",
+   "cr"
+  ],
+  "description": "Агентку ФБР берут в секретную операцию против картеля на мексиканской границе, и правила тут никто не объясняет. Сцена на пограничном переходе держит за горло.",
+  "wiki": "https://en.wikipedia.org/wiki/Sicario_(2015_film)"
+ },
+ {
+  "id": 45,
+  "type": "film",
+  "title": "Неогранённые алмазы",
+  "original": "Uncut Gems",
+  "year": 2019,
+  "country": "США, Швеция",
+  "duration": 135,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "Ювелир из Нью-Йорка, вечный игрок в долгах, ставит всё на редкий опал из Эфиопии. Два часа паники, Адам Сэндлер, которого вы не видели.",
+  "wiki": "https://en.wikipedia.org/wiki/Uncut_Gems"
+ },
+ {
+  "id": 46,
+  "type": "film",
+  "title": "Хорошее время",
+  "original": "Good Time",
+  "year": 2017,
+  "country": "США",
+  "duration": 99,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "После провального ограбления мелкий жулик за одну ночь пытается вытащить брата из тюрьмы. Паттинсон носится по ночному Нью-Йорку, а вы вместе с ним.",
+  "wiki": "https://en.wikipedia.org/wiki/Good_Time_(film)"
+ },
+ {
+  "id": 47,
+  "type": "film",
+  "title": "Лобстер",
+  "original": "The Lobster",
+  "year": 2015,
+  "country": "Греция, Великобритания",
+  "duration": 118,
+  "genres": [
+   "mb",
+   "co",
+   "lo"
+  ],
+  "description": "В мире будущего одиноких отправляют в отель: за 45 дней найди пару или тебя превратят в животное по выбору. Герой выбрал лобстера.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Lobster"
+ },
+ {
+  "id": 48,
+  "type": "film",
+  "title": "Убийство священного оленя",
+  "original": "The Killing of a Sacred Deer",
+  "year": 2017,
+  "country": "Великобритания, Ирландия",
+  "duration": 109,
+  "genres": [
+   "th",
+   "mb",
+   "ho"
+  ],
+  "description": "У хирурга идеальная жизнь, и он зачем-то опекает странного подростка. Вскоре парень ставит ему условие, от которого холодеет спина.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Killing_of_a_Sacred_Deer"
+ },
+ {
+  "id": 49,
+  "type": "film",
+  "title": "Под Сильвер-Лэйк",
+  "original": "Under the Silver Lake",
+  "year": 2018,
+  "country": "США",
+  "duration": 139,
+  "genres": [
+   "mb",
+   "de"
+  ],
+  "description": "Безработный парень в Лос-Анджелесе ищет пропавшую соседку и находит повсюду тайные шифры. Или ему кажется. Отличный фильм для любителей конспирологии.",
+  "wiki": "https://en.wikipedia.org/wiki/Under_the_Silver_Lake"
+ },
+ {
+  "id": 50,
+  "type": "film",
+  "title": "Всё везде и сразу",
+  "original": "Everything Everywhere All at Once",
+  "year": 2022,
+  "country": "США",
+  "duration": 140,
+  "genres": [
+   "mb",
+   "co",
+   "sf"
+  ],
+  "description": "Хозяйка прачечной, задавленная налоговой проверкой, узнаёт, что от неё зависит судьба мультивселенной. Кунг-фу, сосиски вместо пальцев и плач в конце.",
+  "wiki": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+ },
+ {
+  "id": 51,
+  "type": "film",
+  "title": "Прощание",
+  "original": "The Farewell",
+  "year": 2019,
+  "country": "США",
+  "duration": 98,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Бабушке поставили смертельный диагноз, а семья решает ей не говорить и устраивает фальшивую свадьбу, чтобы все приехали попрощаться. Смешно и щемит.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Farewell_(2019_film)"
+ },
+ {
+  "id": 52,
+  "type": "film",
+  "title": "Минари",
+  "original": "Minari",
+  "year": 2020,
+  "country": "США",
+  "duration": 115,
+  "genres": [
+   "dr"
+  ],
+  "description": "Корейская семья переезжает в Арканзас, чтобы отец наконец завёл свою ферму. А потом к ним приезжает бабушка, которая ругается и печёт не печенье.",
+  "wiki": "https://en.wikipedia.org/wiki/Minari"
+ },
+ {
+  "id": 53,
+  "type": "film",
+  "title": "Прошлые жизни",
+  "original": "Past Lives",
+  "year": 2023,
+  "country": "США",
+  "duration": 106,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Друзья детства из Сеула встретились снова через 24 года в Нью-Йорке, и у неё уже есть муж. Тихий фильм о том, что могло бы быть.",
+  "wiki": "https://en.wikipedia.org/wiki/Past_Lives_(film)"
+ },
+ {
+  "id": 54,
+  "type": "film",
+  "title": "Солнце моё",
+  "original": "Aftersun",
+  "year": 2022,
+  "country": "Великобритания, США",
+  "duration": 101,
+  "genres": [
+   "dr"
+  ],
+  "description": "Одиннадцатилетняя девочка с молодым отцом отдыхают в турецком отеле в конце 90-х. Через много лет она пересматривает те видео, и мы вместе с ней.",
+  "wiki": "https://en.wikipedia.org/wiki/Aftersun"
+ },
+ {
+  "id": 55,
+  "type": "film",
+  "title": "Почти семнадцать",
+  "original": "The Edge of Seventeen",
+  "year": 2016,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "У Надин и так тяжёлый подростковый период, а тут её лучшая подруга начинает встречаться с её братом. Мир рушится, а учитель истории язвит.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Edge_of_Seventeen"
+ },
+ {
+  "id": 56,
+  "type": "film",
+  "title": "Восьмой класс",
+  "original": "Eighth Grade",
+  "year": 2018,
+  "country": "США",
+  "duration": 94,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Последняя неделя восьмого класса тихой девочки, которая записывает мотивационные видео на YouTube и которые никто не смотрит. Неловко до мурашек.",
+  "wiki": "https://en.wikipedia.org/wiki/Eighth_Grade_(film)"
+ },
+ {
+  "id": 57,
+  "type": "film",
+  "title": "Синг Стрит",
+  "original": "Sing Street",
+  "year": 2016,
+  "country": "Ирландия, Великобритания",
+  "duration": 106,
+  "genres": [
+   "lo",
+   "co",
+   "dr"
+  ],
+  "description": "Дублин 80-х, подросток собирает рок-группу, чтобы произвести впечатление на загадочную девушку. Песни придумывает получше, чем многие настоящие группы.",
+  "wiki": "https://en.wikipedia.org/wiki/Sing_Street"
+ },
+ {
+  "id": 58,
+  "type": "film",
+  "title": "Однажды",
+  "original": "Once",
+  "year": 2007,
+  "country": "Ирландия",
+  "duration": 86,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Уличный музыкант в Дублине знакомится с чешской девушкой, которая продаёт цветы и играет на пианино. Они начинают записывать песни, и да, песни отличные.",
+  "wiki": "https://en.wikipedia.org/wiki/Once_(film)"
+ },
+ {
+  "id": 59,
+  "type": "film",
+  "title": "Хоть раз в жизни",
+  "original": "Begin Again",
+  "year": 2013,
+  "country": "США",
+  "duration": 104,
+  "genres": [
+   "lo",
+   "co"
+  ],
+  "description": "Музыкальный продюсер, которого уволили, слышит в баре песню девушки, которую только что бросил парень. Они записывают альбом прямо на улицах Нью-Йорка.",
+  "wiki": "https://en.wikipedia.org/wiki/Begin_Again_(film)"
+ },
+ {
+  "id": 60,
+  "type": "film",
+  "title": "Бойфренд из будущего",
+  "original": "About Time",
+  "year": 2013,
+  "country": "Великобритания",
+  "duration": 123,
+  "genres": [
+   "lo",
+   "cz",
+   "sf"
+  ],
+  "description": "В 21 год Тим узнаёт, что мужчины в его семье умеют возвращаться в прошлое. Он решает потратить это на поиски девушки. Тёплое кино, а в конце нужен носовой платок.",
+  "wiki": "https://en.wikipedia.org/wiki/About_Time_(2013_film)"
+ },
+ {
+  "id": 61,
+  "type": "film",
+  "title": "Эта дурацкая любовь",
+  "original": "Crazy, Stupid, Love.",
+  "year": 2011,
+  "country": "США",
+  "duration": 118,
+  "genres": [
+   "co",
+   "lo"
+  ],
+  "description": "От тихого семьянина уходит жена, и молодой ловелас берётся научить его снова знакомиться. Смешно, а в финале будет сюрприз.",
+  "wiki": "https://en.wikipedia.org/wiki/Crazy,_Stupid,_Love"
+ },
+ {
+  "id": 62,
+  "type": "film",
+  "title": "500 дней лета",
+  "original": "(500) Days of Summer",
+  "year": 2009,
+  "country": "США",
+  "duration": 95,
+  "genres": [
+   "lo",
+   "co"
+  ],
+  "description": "Том влюбляется в Саммер, а она с самого начала говорит, что не верит в любовь. Фильм прыгает по этим 500 дням туда и обратно.",
+  "wiki": "https://en.wikipedia.org/wiki/500_Days_of_Summer"
+ },
+ {
+  "id": 63,
+  "type": "film",
+  "title": "Лунный свет",
+  "original": "Moonlight",
+  "year": 2016,
+  "country": "США",
+  "duration": 111,
+  "genres": [
+   "dr"
+  ],
+  "description": "Три периода жизни тихого парня из неблагополучного района Майами. Красивое и очень личное кино.",
+  "wiki": "https://en.wikipedia.org/wiki/Moonlight_(2016_film)"
+ },
+ {
+  "id": 64,
+  "type": "film",
+  "title": "Манчестер у моря",
+  "original": "Manchester by the Sea",
+  "year": 2016,
+  "country": "США",
+  "duration": 135,
+  "genres": [
+   "dr"
+  ],
+  "description": "Угрюмый сантехник возвращается в родной город, потому что умер брат, и узнаёт, что теперь он опекун племянника-подростка. Тяжело, но местами смешно.",
+  "wiki": "https://en.wikipedia.org/wiki/Manchester_by_the_Sea_(film)"
+ },
+ {
+  "id": 65,
+  "type": "film",
+  "title": "Капитан Фантастик",
+  "original": "Captain Fantastic",
+  "year": 2016,
+  "country": "США",
+  "duration": 118,
+  "genres": [
+   "dr",
+   "co",
+   "ad"
+  ],
+  "description": "Отец растит шестерых детей в лесу: охота, философия, скалолазание и никакого интернета. Потом им приходится выехать к людям.",
+  "wiki": "https://en.wikipedia.org/wiki/Captain_Fantastic_(film)"
+ },
+ {
+  "id": 66,
+  "type": "film",
+  "title": "Дорога, дорога домой",
+  "original": "The Way, Way Back",
+  "year": 2013,
+  "country": "США",
+  "duration": 104,
+  "genres": [
+   "co",
+   "dr",
+   "cz"
+  ],
+  "description": "Стеснительный подросток проводит лето с мамой и её неприятным ухажёром, но находит работу в аквапарке. Там его берёт под крыло управляющий-раздолбай.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Way,_Way_Back"
+ },
+ {
+  "id": 67,
+  "type": "film",
+  "title": "Повар на колёсах",
+  "original": "Chef",
+  "year": 2014,
+  "country": "США",
+  "duration": 114,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Шеф-повара уволили после скандала в интернете, и он запускает фургон с кубинскими сэндвичами, а с ним сын и старый друг. После фильма сильно хочется есть.",
+  "wiki": "https://en.wikipedia.org/wiki/Chef_(2014_film)"
+ },
+ {
+  "id": 68,
+  "type": "film",
+  "title": "Невероятная жизнь Уолтера Митти",
+  "original": "The Secret Life of Walter Mitty",
+  "year": 2013,
+  "country": "США, Великобритания",
+  "duration": 114,
+  "genres": [
+   "ad",
+   "co",
+   "cz"
+  ],
+  "description": "Скромный сотрудник фотоотдела журнала Life вечно уходит в фантазии. Пока не теряется один важный негатив и ему не приходится ехать в Гренландию.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Secret_Life_of_Walter_Mitty_(2013_film)"
+ },
+ {
+  "id": 69,
+  "type": "film",
+  "title": "Крупная рыба",
+  "original": "Big Fish",
+  "year": 2003,
+  "country": "США",
+  "duration": 120,
+  "genres": [
+   "ad",
+   "dr",
+   "cz"
+  ],
+  "description": "Сын пытается узнать, кем был его отец, который всю жизнь рассказывал невероятные истории про ведьм, великанов и сиамских близнецов. Тим Бёртон в лучшей форме.",
+  "wiki": "https://en.wikipedia.org/wiki/Big_Fish"
+ },
+ {
+  "id": 70,
+  "type": "film",
+  "title": "Звёздная пыль",
+  "original": "Stardust",
+  "year": 2007,
+  "country": "Великобритания, США",
+  "duration": 127,
+  "genres": [
+   "ad",
+   "lo",
+   "cz"
+  ],
+  "description": "Юноша обещает девушке принести упавшую звезду, переходит за стену в волшебный мир, а звезда оказывается капризной девушкой. Пираты на дирижабле и Де Ниро.",
+  "wiki": "https://en.wikipedia.org/wiki/Stardust_(2007_film)"
+ },
+ {
+  "id": 71,
+  "type": "film",
+  "title": "Принцесса-невеста",
+  "original": "The Princess Bride",
+  "year": 1987,
+  "country": "США, Австралия",
+  "duration": 94,
+  "genres": [
+   "ad",
+   "lo",
+   "cz"
+  ],
+  "description": "Дедушка читает больному внуку сказку про принцессу, пирата, великана и мечника, который ищет убийцу отца. Пародия и сказка одновременно, и обе работают.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Princess_Bride"
+ },
+ {
+  "id": 72,
+  "type": "film",
+  "title": "В поисках галактики",
+  "original": "Galaxy Quest",
+  "year": 1999,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "co",
+   "sf"
+  ],
+  "description": "Актёров давно закрытого сериала про космос инопланетяне принимают за настоящий экипаж и просят спасти их от врагов. Пародия на «Звёздный путь», смешнее, чем ожидаешь.",
+  "wiki": "https://en.wikipedia.org/wiki/Galaxy_Quest"
+ },
+ {
+  "id": 73,
+  "type": "film",
+  "title": "Грань будущего",
+  "original": "Edge of Tomorrow",
+  "year": 2014,
+  "country": "США",
+  "duration": 113,
+  "genres": [
+   "sf",
+   "ad",
+   "mb"
+  ],
+  "description": "Пиар-офицер, который ни разу не был в бою, погибает в первые минуты высадки и просыпается накануне. Снова и снова, и Эмили Блант знает, что с этим делать.",
+  "wiki": "https://en.wikipedia.org/wiki/Edge_of_Tomorrow"
+ },
+ {
+  "id": 74,
+  "type": "film",
+  "title": "Петля времени",
+  "original": "Looper",
+  "year": 2012,
+  "country": "США, Китай",
+  "duration": 119,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "В будущем мафия отправляет людей в прошлое, где их ждёт киллер. Однажды киллер видит перед собой самого себя, только постарше.",
+  "wiki": "https://en.wikipedia.org/wiki/Looper_(film)"
+ },
+ {
+  "id": 75,
+  "type": "film",
+  "title": "Исходный код",
+  "original": "Source Code",
+  "year": 2011,
+  "country": "США, Франция",
+  "duration": 93,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "Военный приходит в себя в поезде в чужом теле, и у него восемь минут, чтобы найти бомбу. Потом всё заново.",
+  "wiki": "https://en.wikipedia.org/wiki/Source_Code"
+ },
+ {
+  "id": 76,
+  "type": "film",
+  "title": "Патруль времени",
+  "original": "Predestination",
+  "year": 2014,
+  "country": "Австралия",
+  "duration": 97,
+  "genres": [
+   "sf",
+   "mb"
+  ],
+  "description": "Агент из организации, которая путешествует во времени, пытается поймать неуловимого террориста. В баре он слушает очень странную историю жизни.",
+  "wiki": "https://en.wikipedia.org/wiki/Predestination_(film)"
+ },
+ {
+  "id": 77,
+  "type": "film",
+  "title": "Гаттака",
+  "original": "Gattaca",
+  "year": 1997,
+  "country": "США",
+  "duration": 101,
+  "genres": [
+   "sf",
+   "dr"
+  ],
+  "description": "В обществе, где всё решают гены, парень с плохой ДНК мечтает полететь в космос. Он берёт чужую личность, а тут убийство в здании.",
+  "wiki": "https://en.wikipedia.org/wiki/Gattaca"
+ },
+ {
+  "id": 78,
+  "type": "film",
+  "title": "Дитя человеческое",
+  "original": "Children of Men",
+  "year": 2006,
+  "country": "Великобритания, США",
+  "duration": 106,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "2027 год, люди почти двадцать лет не могут иметь детей, Британия в хаосе. Уставший чиновник соглашается провести через страну одну девушку.",
+  "wiki": "https://ru.wikipedia.org/wiki/Дитя_человеческое_(фильм,_2006)"
+ },
+ {
+  "id": 79,
+  "type": "film",
+  "title": "Район № 9",
+  "original": "District 9",
+  "year": 2009,
+  "country": "ЮАР, США",
+  "duration": 112,
+  "genres": [
+   "sf"
+  ],
+  "description": "Над Йоханнесбургом завис корабль, а инопланетян, похожих на креветок, держат в трущобах. Чиновнику поручают их выселить, и с ним случается неприятность.",
+  "wiki": "https://en.wikipedia.org/wiki/District_9"
+ },
+ {
+  "id": 80,
+  "type": "film",
+  "title": "Сквозь снег",
+  "original": "설국열차",
+  "year": 2013,
+  "country": "Южная Корея, Чехия",
+  "duration": 126,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "Земля замёрзла, а последние люди живут в бесконечно движущемся поезде. В хвостовых вагонах бедняки, и им это надоело.",
+  "wiki": "https://en.wikipedia.org/wiki/Snowpiercer"
+ },
+ {
+  "id": 81,
+  "type": "film",
+  "title": "Апгрейд",
+  "original": "Upgrade",
+  "year": 2018,
+  "country": "Австралия",
+  "duration": 100,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "Парализованному механику вживляют чип, который возвращает ему тело и предлагает помочь отомстить. Чип умеет драться лучше хозяина, и у него есть мнение.",
+  "wiki": "https://en.wikipedia.org/wiki/Upgrade_(film)"
+ },
+ {
+  "id": 82,
+  "type": "film",
+  "title": "Кловерфилд, 10",
+  "original": "10 Cloverfield Lane",
+  "year": 2016,
+  "country": "США",
+  "duration": 103,
+  "genres": [
+   "th",
+   "sf"
+  ],
+  "description": "Девушка приходит в себя после аварии в бункере, а хозяин говорит, что наверху всё погибло. Может, он спаситель. А может, всё не так.",
+  "wiki": "https://en.wikipedia.org/wiki/10_Cloverfield_Lane"
+ },
+ {
+  "id": 83,
+  "type": "film",
+  "title": "Тихое место",
+  "original": "A Quiet Place",
+  "year": 2018,
+  "country": "США",
+  "duration": 90,
+  "genres": [
+   "ho",
+   "th"
+  ],
+  "description": "Семья живёт в полной тишине, потому что любой звук приманивает слепых тварей. А мама беременна.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Quiet_Place"
+ },
+ {
+  "id": 84,
+  "type": "film",
+  "title": "Приглашение",
+  "original": "The Invitation",
+  "year": 2015,
+  "country": "США",
+  "duration": 99,
+  "genres": [
+   "th",
+   "ho"
+  ],
+  "description": "Мужчина приходит на вечеринку в дом бывшей жены, которая вернулась после долгого исчезновения и с новым мужем. Все слишком спокойные, а двери заперты.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Invitation_(2015_film)"
+ },
+ {
+  "id": 85,
+  "type": "film",
+  "title": "Другие",
+  "original": "The Others",
+  "year": 2001,
+  "country": "США, Испания",
+  "duration": 101,
+  "genres": [
+   "ho",
+   "mb"
+  ],
+  "description": "После войны мать с двумя детьми, которым нельзя на свет, живёт в огромном доме на острове. Новые слуги ведут себя странно, и в доме кто-то ещё есть.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Others_(2001_film)"
+ },
+ {
+  "id": 86,
+  "type": "film",
+  "title": "Спуск",
+  "original": "The Descent (El descenso)",
+  "year": 2005,
+  "country": "Великобритания",
+  "duration": 99,
+  "genres": [
+   "ho"
+  ],
+  "description": "Шесть подруг спускаются в пещеры, обвал отрезает выход, и они понимают, что там не одни. Клаустрофобам лучше не надо.",
+  "wiki": "https://ru.wikipedia.org/wiki/Спуск_(фильм)"
+ },
+ {
+  "id": 87,
+  "type": "film",
+  "title": "Фарго",
+  "original": "Fargo",
+  "year": 1996,
+  "country": "США, Великобритания",
+  "duration": 98,
+  "genres": [
+   "cr",
+   "co",
+   "de"
+  ],
+  "description": "Продавец машин, задолжавший деньги, нанимает двух бандитов похитить свою жену. Всё идёт не так, а дело ведёт беременная шериф с акцентом.",
+  "wiki": "https://en.wikipedia.org/wiki/Fargo_(1996_film)"
+ },
+ {
+  "id": 88,
+  "type": "film",
+  "title": "После прочтения сжечь",
+  "original": "Burn After Reading",
+  "year": 2008,
+  "country": "Франция, США",
+  "duration": 96,
+  "genres": [
+   "co"
+  ],
+  "description": "Два тренера фитнес-зала находят диск с мемуарами уволенного аналитика ЦРУ и решают его шантажировать. Самые глупые шпионские игры с Брэдом Питтом.",
+  "wiki": "https://en.wikipedia.org/wiki/Burn_After_Reading"
+ },
+ {
+  "id": 89,
+  "type": "film",
+  "title": "Серьёзный человек",
+  "original": "A Serious Man",
+  "year": 2009,
+  "country": "США, Франция",
+  "duration": 105,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "У преподавателя физики в 1967 году всё рушится разом: жена, работа, брат на диване. Он ходит к трём раввинам за ответом. Коэны как они есть.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Serious_Man"
+ },
+ {
+  "id": 90,
+  "type": "film",
+  "title": "Внутри Льюина Дэвиса",
+  "original": "Inside Llewyn Davis",
+  "year": 2013,
+  "country": "США, Франция",
+  "duration": 105,
+  "genres": [
+   "dr"
+  ],
+  "description": "Неделя из жизни фолк-певца в Нью-Йорке 1961 года: без денег, без квартиры, с чужим котом на руках. Песни прекрасные, а жизнь не очень.",
+  "wiki": "https://en.wikipedia.org/wiki/Inside_Llewyn_Davis"
+ },
+ {
+  "id": 91,
+  "type": "film",
+  "title": "О, где же ты, брат?",
+  "original": "O Brother, Where Art Thou?",
+  "year": 2000,
+  "country": "Франция, США",
+  "duration": 103,
+  "genres": [
+   "co",
+   "ad"
+  ],
+  "description": "Три беглых заключённых в Миссисипи 30-х идут за спрятанным кладом и случайно записывают хитовую песню. «Одиссея» Гомера на кантри-лад.",
+  "wiki": "https://en.wikipedia.org/wiki/O_Brother,_Where_Art_Thou?"
+ },
+ {
+  "id": 92,
+  "type": "film",
+  "title": "Предел риска",
+  "original": "Margin Call",
+  "year": 2011,
+  "country": "США",
+  "duration": 109,
+  "genres": [
+   "dr",
+   "th"
+  ],
+  "description": "Сутки в инвестиционном банке накануне кризиса 2008 года: молодой аналитик понимает, что фирма вот-вот рухнет. Совещания ночью страшнее любого боевика.",
+  "wiki": "https://en.wikipedia.org/wiki/Margin_Call"
+ },
+ {
+  "id": 93,
+  "type": "film",
+  "title": "Короткий срок 12",
+  "original": "Short Term 12",
+  "year": 2013,
+  "country": "США",
+  "duration": 96,
+  "genres": [
+   "dr"
+  ],
+  "description": "Молодая сотрудница приюта для подростков пытается помочь новой девочке, а сама еле справляется со своим прошлым. Бри Ларсон до Оскара.",
+  "wiki": "https://en.wikipedia.org/wiki/Short_Term_12"
+ },
+ {
+  "id": 94,
+  "type": "film",
+  "title": "Прощай, детка, прощай",
+  "original": "Gone Baby Gone",
+  "year": 2007,
+  "country": "США",
+  "duration": 114,
+  "genres": [
+   "de",
+   "cr",
+   "dr"
+  ],
+  "description": "Частные детективы из Бостона ищут пропавшую четырёхлетнюю девочку. Чем глубже копают, тем сложнее понять, что правильно.",
+  "wiki": "https://en.wikipedia.org/wiki/Gone_Baby_Gone"
+ },
+ {
+  "id": 95,
+  "type": "film",
+  "title": "Малхолланд Драйв",
+  "original": "Mulholland Drive",
+  "year": 2001,
+  "country": "США",
+  "duration": 147,
+  "genres": [
+   "mb",
+   "th"
+  ],
+  "description": "Начинающая актриса приезжает в Голливуд и находит в квартире тётки женщину, потерявшую память. Линч, так что объяснять никто ничего не будет.",
+  "wiki": "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)"
+ },
+ {
+  "id": 96,
+  "type": "film",
+  "title": "Донни Дарко",
+  "original": "Donnie Darko",
+  "year": 2001,
+  "country": "США",
+  "duration": 113,
+  "genres": [
+   "mb",
+   "sf"
+  ],
+  "description": "Ночью огромный кролик выводит подростка из дома и говорит, что через 28 дней конец света. Тем временем на его спальню падает турбина самолёта.",
+  "wiki": "https://en.wikipedia.org/wiki/Donnie_Darko"
+ },
+ {
+  "id": 97,
+  "type": "film",
+  "title": "Быть Джоном Малковичем",
+  "original": "Being John Malkovich",
+  "year": 1999,
+  "country": "США",
+  "duration": 108,
+  "genres": [
+   "mb",
+   "co"
+  ],
+  "description": "Безработный кукловод находит в офисе маленькую дверь, которая ведёт прямо в голову актёру Джону Малковичу. На 15 минут, потом выкидывает у шоссе.",
+  "wiki": "https://en.wikipedia.org/wiki/Being_John_Malkovich"
+ },
+ {
+  "id": 98,
+  "type": "film",
+  "title": "Аномализа",
+  "original": "Anomalisa",
+  "year": 2015,
+  "country": "США",
+  "duration": 90,
+  "genres": [
+   "an",
+   "dr"
+  ],
+  "description": "Мотивационный спикер приезжает в Цинциннати, и у всех вокруг одно лицо и один голос. Кроме одной девушки. Кукольная анимация, совсем не детская.",
+  "wiki": "https://en.wikipedia.org/wiki/Anomalisa"
+ },
+ {
+  "id": 99,
+  "type": "film",
+  "title": "Плезантвиль",
+  "original": "Pleasantville",
+  "year": 1998,
+  "country": "США",
+  "duration": 120,
+  "genres": [
+   "cz",
+   "sf",
+   "co"
+  ],
+  "description": "Брат и сестра попадают внутрь чёрно-белого ситкома 50-х, где всё идеально. Они начинают раскрашивать этот мир, буквально.",
+  "wiki": "https://en.wikipedia.org/wiki/Pleasantville_(film)"
+ },
+ {
+  "id": 100,
+  "type": "film",
+  "title": "Персонаж",
+  "original": "Stranger than Fiction",
+  "year": 2006,
+  "country": "США",
+  "duration": 108,
+  "genres": [
+   "co",
+   "mb",
+   "lo"
+  ],
+  "description": "Налоговый инспектор начинает слышать голос писательницы, которая рассказывает его жизнь. И, кажется, она собирается его убить.",
+  "wiki": "https://en.wikipedia.org/wiki/Stranger_than_Fiction_(2006_film)"
+ },
+ {
+  "id": 101,
+  "type": "film",
+  "title": "Ларс и настоящая девушка",
+  "original": "Lars and the Real Girl",
+  "year": 2007,
+  "country": "США, Канада",
+  "duration": 106,
+  "genres": [
+   "co",
+   "dr",
+   "cz"
+  ],
+  "description": "Застенчивый Ларс знакомит семью со своей девушкой, а она силиконовая кукла. И весь городок решает ему подыграть.",
+  "wiki": "https://en.wikipedia.org/wiki/Lars_and_the_Real_Girl"
+ },
+ {
+  "id": 102,
+  "type": "film",
+  "title": "Безопасность не гарантируется",
+  "original": "Safety Not Guaranteed",
+  "year": 2012,
+  "country": "США",
+  "duration": 86,
+  "genres": [
+   "co",
+   "lo",
+   "sf"
+  ],
+  "description": "Журналисты едут проверить человека, который дал объявление: ищу напарника для путешествия во времени. Одна стажёрка внедряется под прикрытием.",
+  "wiki": "https://en.wikipedia.org/wiki/Safety_Not_Guaranteed"
+ },
+ {
+  "id": 103,
+  "type": "film",
+  "title": "На обочине",
+  "original": "Sideways",
+  "year": 2004,
+  "country": "США",
+  "duration": 127,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Неудачливый писатель везёт друга-актёра на винодельни Калифорнии за неделю до его свадьбы. Друг хочет приключений, а писатель хочет пить пино нуар.",
+  "wiki": "https://en.wikipedia.org/wiki/Sideways"
+ },
+ {
+  "id": 104,
+  "type": "film",
+  "title": "Небраска",
+  "original": "Nebraska",
+  "year": 2013,
+  "country": "США",
+  "duration": 115,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Пожилой отец уверен, что выиграл миллион по рекламной рассылке, и сын везёт его через несколько штатов забрать приз. Чёрно-белое и очень нежное.",
+  "wiki": "https://en.wikipedia.org/wiki/Nebraska_(film)"
+ },
+ {
+  "id": 105,
+  "type": "film",
+  "title": "Оставленные",
+  "original": "The Holdovers",
+  "year": 2023,
+  "country": "США",
+  "duration": 133,
+  "genres": [
+   "co",
+   "dr",
+   "cz"
+  ],
+  "description": "Ворчливого учителя оставляют на рождественские каникулы в пустой школе с учеником, которого никто не забрал домой, и поварихой. Рождественское кино без сахара.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Holdovers"
+ },
+ {
+  "id": 106,
+  "type": "film",
+  "title": "Маленькие женщины",
+  "original": "Little Women",
+  "year": 2019,
+  "country": "США",
+  "duration": 134,
+  "genres": [
+   "lo",
+   "dr",
+   "cz"
+  ],
+  "description": "Четыре сестры Марч взрослеют, ссорятся, влюбляются и спорят, как жить. Грета Гервиг рассказала классику так, что она звучит свежо.",
+  "wiki": "https://en.wikipedia.org/wiki/Little_Women_(2019_film)"
+ },
+ {
+  "id": 107,
+  "type": "film",
+  "title": "Гордость и предубеждение",
+  "original": "Pride & Prejudice",
+  "year": 2005,
+  "country": "Великобритания, Франция",
+  "duration": 127,
+  "genres": [
+   "lo",
+   "cz"
+  ],
+  "description": "Острая на язык Элизабет Беннет и надменный мистер Дарси с первого взгляда терпеть друг друга не могут. Рассвет в поле, классика под плед.",
+  "wiki": "https://ru.wikipedia.org/wiki/Гордость_и_предубеждение_(фильм,_2005)"
+ },
+ {
+  "id": 108,
+  "type": "film",
+  "title": "Когда Гарри встретил Салли",
+  "original": "When Harry Met Sally",
+  "year": 1989,
+  "country": "США",
+  "duration": 90,
+  "genres": [
+   "lo",
+   "co",
+   "cz"
+  ],
+  "description": "Гарри и Салли знакомятся в машине и сразу друг друга раздражают, а потом много лет встречаются случайно. Может ли мужчина дружить с женщиной, вот вопрос.",
+  "wiki": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+ },
+ {
+  "id": 109,
+  "type": "film",
+  "title": "Вам письмо",
+  "original": "You've Got Mail",
+  "year": 1998,
+  "country": "США",
+  "duration": 114,
+  "genres": [
+   "lo",
+   "cz"
+  ],
+  "description": "Владелица маленького книжного и хозяин книжной сети, который её разоряет, в жизни враги. А в интернете они анонимно переписываются и влюбляются.",
+  "wiki": "https://en.wikipedia.org/wiki/You've_Got_Mail"
+ },
+ {
+  "id": 110,
+  "type": "film",
+  "title": "Отпуск по обмену",
+  "original": "The Holiday",
+  "year": 2006,
+  "country": "Великобритания, США",
+  "duration": 135,
+  "genres": [
+   "lo",
+   "cz"
+  ],
+  "description": "Две женщины, которых обидели мужчины, на Рождество меняются домами через интернет: Лос-Анджелес на английскую деревню. Идеально под плед в декабре.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Holiday"
+ },
+ {
+  "id": 111,
+  "type": "film",
+  "title": "Отличница лёгкого поведения",
+  "original": "Easy A",
+  "year": 2010,
+  "country": "США",
+  "duration": 92,
+  "genres": [
+   "co",
+   "lo"
+  ],
+  "description": "Школьница соврала про потерю девственности, слух разнёсся по всей школе, и она решает этим воспользоваться. Эмма Стоун в своей лучшей ранней роли.",
+  "wiki": "https://en.wikipedia.org/wiki/Easy_A"
+ },
+ {
+  "id": 112,
+  "type": "film",
+  "title": "10 причин моей ненависти",
+  "original": "10 Things I Hate About You",
+  "year": 1999,
+  "country": "США",
+  "duration": 97,
+  "genres": [
+   "co",
+   "lo"
+  ],
+  "description": "Младшей сестре нельзя на свидания, пока на них не пойдёт старшая. А старшая всех презирает, так что для неё нанимают Хита Леджера.",
+  "wiki": "https://en.wikipedia.org/wiki/10_Things_I_Hate_About_You"
+ },
+ {
+  "id": 113,
+  "type": "film",
+  "title": "SuperПерцы",
+  "original": "Superbad",
+  "year": 2007,
+  "country": "США",
+  "duration": 114,
+  "genres": [
+   "co"
+  ],
+  "description": "Два лучших друга перед выпуском хотят добыть алкоголь на вечеринку и наконец понравиться девчонкам. Им помогает ботан с липовыми правами на имя Маклович.",
+  "wiki": "https://en.wikipedia.org/wiki/Superbad"
+ },
+ {
+  "id": 114,
+  "type": "film",
+  "title": "Ночные игры",
+  "original": "Game Night",
+  "year": 2018,
+  "country": "США",
+  "duration": 100,
+  "genres": [
+   "co",
+   "cr"
+  ],
+  "description": "Пара устраивает вечера настольных игр, брат героя предлагает игру в похищение. Но когда его реально похищают, все думают, что это часть игры.",
+  "wiki": "https://en.wikipedia.org/wiki/Game_Night_(film)"
+ },
+ {
+  "id": 115,
+  "type": "film",
+  "title": "Убойные каникулы",
+  "original": "Tucker & Dale vs Evil",
+  "year": 2010,
+  "country": "Канада, США",
+  "duration": 89,
+  "genres": [
+   "co",
+   "ho"
+  ],
+  "description": "Два добродушных деревенщины едут чинить хижину в лесу, а студенты решили, что это маньяки. Студенты начинают погибать, и сами в этом виноваты.",
+  "wiki": "https://en.wikipedia.org/wiki/Tucker_&_Dale_vs._Evil"
+ },
+ {
+  "id": 116,
+  "type": "film",
+  "title": "Я иду искать",
+  "original": "Ready or Not",
+  "year": 2019,
+  "country": "США",
+  "duration": 95,
+  "genres": [
+   "ho",
+   "co"
+  ],
+  "description": "В первую брачную ночь невеста узнаёт, что в семье мужа традиция: сыграть с новеньким в прятки. Только ищут её с ружьями.",
+  "wiki": "https://en.wikipedia.org/wiki/Ready_or_Not_(2019_film)"
+ },
+ {
+  "id": 117,
+  "type": "film",
+  "title": "Хижина в лесу",
+  "original": "The Cabin in the Woods",
+  "year": 2011,
+  "country": "США, Канада",
+  "duration": 95,
+  "genres": [
+   "ho",
+   "co",
+   "mb"
+  ],
+  "description": "Пятеро студентов едут на выходные в хижину в лесу. Звучит банально, но вы уже не о том подумали.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Cabin_in_the_Woods"
+ },
+ {
+  "id": 118,
+  "type": "film",
+  "title": "Варвар",
+  "original": "Barbarian",
+  "year": 2022,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "ho"
+  ],
+  "description": "Девушка сняла дом на сутки в Детройте, а он уже занят другим гостем. Это ещё не самое странное в этом доме.",
+  "wiki": "https://en.wikipedia.org/wiki/Barbarian_(2022_film)"
+ },
+ {
+  "id": 119,
+  "type": "film",
+  "title": "X",
+  "original": "x",
+  "year": 2022,
+  "country": "США, Канада",
+  "duration": 106,
+  "genres": [
+   "ho"
+  ],
+  "description": "1979 год, компания снимает взрослое кино на ферме у пожилой пары в Техасе. Хозяева на это смотрят не очень приветливо, особенно бабушка.",
+  "wiki": "https://en.wikipedia.org/wiki/X_(2022_film)"
+ },
+ {
+  "id": 120,
+  "type": "film",
+  "title": "Демон внутри",
+  "original": "The Autopsy of Jane Doe",
+  "year": 2016,
+  "country": "США, Великобритания",
+  "duration": 86,
+  "genres": [
+   "ho",
+   "de"
+  ],
+  "description": "Отец и сын, коронеры в маленьком городке, получают на ночь тело неизвестной девушки. Чем дальше вскрытие, тем меньше понятно.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Autopsy_of_Jane_Doe"
+ },
+ {
+  "id": 121,
+  "type": "film",
+  "title": "Синистер",
+  "original": "Sinister",
+  "year": 2012,
+  "country": "США, Великобритания",
+  "duration": 105,
+  "genres": [
+   "ho"
+  ],
+  "description": "Писатель тру-крайма въезжает в дом, где убили семью, и находит на чердаке коробку старых плёнок. Не надо было смотреть.",
+  "wiki": "https://en.wikipedia.org/wiki/Sinister_(film)"
+ },
+ {
+  "id": 122,
+  "type": "film",
+  "title": "Мы",
+  "original": "Us",
+  "year": 2019,
+  "country": "США",
+  "duration": 116,
+  "genres": [
+   "ho",
+   "th"
+  ],
+  "description": "Семья приезжает в летний дом, а ночью у дорожки появляются четыре человека, точь-в-точь как они. Только в красных комбинезонах и с ножницами.",
+  "wiki": "https://en.wikipedia.org/wiki/Us_(2019_film)"
+ },
+ {
+  "id": 123,
+  "type": "film",
+  "title": "Нет",
+  "original": "Nope",
+  "year": 2022,
+  "country": "США, Япония",
+  "duration": 130,
+  "genres": [
+   "ho",
+   "sf"
+  ],
+  "description": "Брат и сестра разводят лошадей для кино на ранчо и замечают в небе над ним что-то. Они решают снять это на камеру и разбогатеть.",
+  "wiki": "https://en.wikipedia.org/wiki/Nope_(film)"
+ },
+ {
+  "id": 124,
+  "type": "film",
+  "title": "Тела, тела, тела",
+  "original": "Bodies Bodies Bodies",
+  "year": 2022,
+  "country": "США",
+  "duration": 94,
+  "genres": [
+   "ho",
+   "co",
+   "de"
+  ],
+  "description": "Компания богатых двадцатилеток в ураган играет в особняке в «убийцу», а потом находят настоящее тело. Дальше все подозревают всех, и все токсичные.",
+  "wiki": "https://en.wikipedia.org/wiki/Bodies_Bodies_Bodies"
+ },
+ {
+  "id": 125,
+  "type": "film",
+  "title": "Легенда о Зелёном рыцаре",
+  "original": "The Green Knight",
+  "year": 2021,
+  "country": "США, Ирландия",
+  "duration": 130,
+  "genres": [
+   "ad",
+   "mb"
+  ],
+  "description": "Племянник короля Артура принимает вызов загадочного рыцаря и отрубает ему голову. Через год нужно ехать и подставить свою.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Green_Knight_(film)"
+ },
+ {
+  "id": 126,
+  "type": "film",
+  "title": "Середина 90-х",
+  "original": "Mid90s",
+  "year": 2018,
+  "country": "США",
+  "duration": 84,
+  "genres": [
+   "dr"
+  ],
+  "description": "Тринадцатилетний Стиви пристаёт к компании скейтеров в Лос-Анджелесе 90-х. Плёнка, пыльные улицы и попытка быть взрослее, чем ты есть.",
+  "wiki": "https://en.wikipedia.org/wiki/Mid90s"
+ },
+ {
+  "id": 127,
+  "type": "film",
+  "title": "Затерянный город Z",
+  "original": "The Lost City of Z",
+  "year": 2016,
+  "country": "США",
+  "duration": 140,
+  "genres": [
+   "ad",
+   "dr"
+  ],
+  "description": "Британский офицер в начале XX века уходит в джунгли Амазонии и уверен, что там была великая цивилизация. Он возвращается туда снова и снова.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Lost_City_of_Z_(film)"
+ },
+ {
+  "id": 128,
+  "type": "film",
+  "title": "В диких условиях",
+  "original": "Into the Wild",
+  "year": 2007,
+  "country": "США",
+  "duration": 148,
+  "genres": [
+   "ad",
+   "dr"
+  ],
+  "description": "Выпускник отдаёт сбережения на благотворительность и уезжает автостопом на Аляску жить в дикой природе. Реальная история, после которой не хочется в ипотеку.",
+  "wiki": "https://en.wikipedia.org/wiki/Into_the_Wild_(film)"
+ },
+ {
+  "id": 129,
+  "type": "film",
+  "title": "Дикая",
+  "original": "Wild",
+  "year": 2014,
+  "country": "США",
+  "duration": 115,
+  "genres": [
+   "ad",
+   "dr"
+  ],
+  "description": "Женщина в одиночку идёт больше тысячи миль по горной тропе вдоль тихоокеанского побережья. С тяжеленным рюкзаком и кучей воспоминаний.",
+  "wiki": "https://en.wikipedia.org/wiki/Wild_(2014_film)"
+ },
+ {
+  "id": 130,
+  "type": "film",
+  "title": "Хозяин морей: На краю Земли",
+  "original": "Master and Commander: The Far Side of the World",
+  "year": 2003,
+  "country": "США",
+  "duration": 133,
+  "genres": [
+   "ad"
+  ],
+  "description": "Британский фрегат во время наполеоновских войн охотится на французский корабль, который сильнее. Рассел Кроу капитан, качка чувствуется.",
+  "wiki": "https://en.wikipedia.org/wiki/Master_and_Commander:_The_Far_Side_of_the_World"
+ },
+ {
+  "id": 131,
+  "type": "film",
+  "title": "Мумия",
+  "original": "The Mummy",
+  "year": 1999,
+  "country": "США",
+  "duration": 124,
+  "genres": [
+   "ad",
+   "cz",
+   "co"
+  ],
+  "description": "Библиотекарша, её брат и авантюрист находят в Египте затерянный город мёртвых и случайно будят мумию. Приключения из детства, не стареют.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Mummy_(1999_film)"
+ },
+ {
+  "id": 132,
+  "type": "film",
+  "title": "Запределье",
+  "original": "The Fall",
+  "year": 2006,
+  "country": "США, Индия",
+  "duration": 117,
+  "genres": [
+   "ad",
+   "mb"
+  ],
+  "description": "1915 год, больница в Лос-Анджелесе: каскадёр после травмы рассказывает маленькой девочке сказку про пятерых героев. Снимали в двадцати странах без компьютерной графики.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Fall_(2006_film)"
+ },
+ {
+  "id": 133,
+  "type": "film",
+  "title": "Останься со мной",
+  "original": "Stand by Me",
+  "year": 1986,
+  "country": "США",
+  "duration": 89,
+  "genres": [
+   "ad",
+   "dr",
+   "cz"
+  ],
+  "description": "Четверо мальчишек летом 1959-го идут через лес посмотреть на тело пропавшего парня. Главное в этом походе совсем не тело.",
+  "wiki": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)"
+ },
+ {
+  "id": 134,
+  "type": "film",
+  "title": "Балбесы",
+  "original": "The Goonies",
+  "year": 1985,
+  "country": "США",
+  "duration": 114,
+  "genres": [
+   "ad",
+   "co",
+   "cz"
+  ],
+  "description": "Компания подростков находит на чердаке пиратскую карту и лезет в подземелья, пока их дома не снесли. Чистые 80-е.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Goonies"
+ },
+ {
+  "id": 135,
+  "type": "film",
+  "title": "Кролик Джоджо",
+  "original": "Jojo Rabbit",
+  "year": 2019,
+  "country": "Новая Зеландия, Чехия",
+  "duration": 108,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Десятилетний мальчик в нацистской Германии фанатеет от Гитлера, который, кстати, его воображаемый друг. А мама прячет на чердаке еврейскую девочку.",
+  "wiki": "https://en.wikipedia.org/wiki/Jojo_Rabbit"
+ },
+ {
+  "id": 136,
+  "type": "film",
+  "title": "Поиск",
+  "original": "Searching",
+  "year": 2018,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "th",
+   "de"
+  ],
+  "description": "Пропала шестнадцатилетняя дочь, и отец ищет её через ноутбук: соцсети, переписки, видеочаты. Весь фильм происходит на экране компьютера, и это работает.",
+  "wiki": "https://en.wikipedia.org/wiki/Searching_(film)"
+ },
+ {
+  "id": 137,
+  "type": "film",
+  "title": "Улика",
+  "original": "Clue",
+  "year": 1985,
+  "country": "США",
+  "duration": 94,
+  "genres": [
+   "de",
+   "co"
+  ],
+  "description": "Шестеро гостей, дворецкий и мёртвый хозяин дома в грозовую ночь. Фильм по настольной игре, и у него три разных концовки.",
+  "wiki": "https://en.wikipedia.org/wiki/Clue_(film)"
+ },
+ {
+  "id": 138,
+  "type": "film",
+  "title": "Кирпич",
+  "original": "Brick",
+  "year": 2005,
+  "country": "США",
+  "duration": 110,
+  "genres": [
+   "de",
+   "cr"
+  ],
+  "description": "Школьник-одиночка ищет бывшую девушку и попадает в наркоподполье своей школы. Нуар как из 40-х, только в американской старшей школе.",
+  "wiki": "https://en.wikipedia.org/wiki/Brick_(film)"
+ },
+ {
+  "id": 139,
+  "type": "film",
+  "title": "Поцелуй навылет",
+  "original": "Kiss Kiss Bang Bang",
+  "year": 2005,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "co",
+   "de",
+   "cr"
+  ],
+  "description": "Мелкий вор случайно оказывается на прослушивании в Голливуде, и его отправляют на стажировку к частному детективу. Роберт Дауни-младший болтает без умолку.",
+  "wiki": "https://en.wikipedia.org/wiki/Kiss_Kiss_Bang_Bang"
+ },
+ {
+  "id": 140,
+  "type": "film",
+  "title": "Секреты Лос-Анджелеса",
+  "original": "L.A. Confidential",
+  "year": 1997,
+  "country": "США",
+  "duration": 132,
+  "genres": [
+   "de",
+   "cr"
+  ],
+  "description": "Лос-Анджелес 50-х, три очень разных копа расследуют бойню в кофейне. Каждый со своими грязными тайнами.",
+  "wiki": "https://en.wikipedia.org/wiki/L.A._Confidential_(film)"
+ },
+ {
+  "id": 141,
+  "type": "film",
+  "title": "Первобытный страх",
+  "original": "Primal Fear",
+  "year": 1996,
+  "country": "США",
+  "duration": 129,
+  "genres": [
+   "th",
+   "de"
+  ],
+  "description": "Звёздный адвокат берётся защищать заикающегося алтарного служку, обвинённого в убийстве архиепископа. Дебют Эдварда Нортона.",
+  "wiki": "https://en.wikipedia.org/wiki/Primal_Fear_(film)"
+ },
+ {
+  "id": 142,
+  "type": "film",
+  "title": "Идентификация",
+  "original": "Identity",
+  "year": 2003,
+  "country": "США",
+  "duration": 90,
+  "genres": [
+   "th",
+   "de",
+   "mb"
+  ],
+  "description": "В ливень десять незнакомцев застревают в придорожном мотеле, и их начинают убивать по одному. Тем временем где-то идёт пересмотр дела маньяка.",
+  "wiki": "https://en.wikipedia.org/wiki/Identity_(2003_film)"
+ },
+ {
+  "id": 143,
+  "type": "film",
+  "title": "Игра",
+  "original": "The Game",
+  "year": 1997,
+  "country": "США",
+  "duration": 128,
+  "genres": [
+   "th",
+   "mb"
+  ],
+  "description": "Брат дарит богатому банкиру на день рождения участие в игре от загадочной компании. Где кончается игра, банкир понять не может.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Game_(1997_film)"
+ },
+ {
+  "id": 144,
+  "type": "film",
+  "title": "Под покровом ночи",
+  "original": "Nocturnal Animals",
+  "year": 2016,
+  "country": "США",
+  "duration": 116,
+  "genres": [
+   "th",
+   "dr"
+  ],
+  "description": "Владелица галереи получает рукопись романа от бывшего мужа, которого бросила 20 лет назад. Роман жестокий, и она читает его как послание.",
+  "wiki": "https://en.wikipedia.org/wiki/Nocturnal_Animals"
+ },
+ {
+  "id": 145,
+  "type": "film",
+  "title": "Машинист",
+  "original": "The Machinist",
+  "year": 2004,
+  "country": "Испания, Франция",
+  "duration": 98,
+  "genres": [
+   "th",
+   "mb"
+  ],
+  "description": "Токарь не спит уже год и похудел до скелета. На холодильнике кто-то оставляет ему записки.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Machinist"
+ },
+ {
+  "id": 146,
+  "type": "film",
+  "title": "Треугольник",
+  "original": "Triangle",
+  "year": 2009,
+  "country": "Великобритания, Австралия",
+  "duration": 99,
+  "genres": [
+   "th",
+   "mb"
+  ],
+  "description": "Компания выходит в море на яхте, попадает в шторм и пересаживается на пустой лайнер. Пустой, но кто-то на нём есть.",
+  "wiki": "https://en.wikipedia.org/wiki/Triangle_(2009_British_film)"
+ },
+ {
+  "id": 147,
+  "type": "film",
+  "title": "Куб",
+  "original": "Cube",
+  "year": 1997,
+  "country": "Канада",
+  "duration": 90,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "Люди просыпаются в комнате-кубе, и каждая дверь ведёт в такой же куб. В некоторых ловушки. Почему они тут, не знает никто.",
+  "wiki": "https://en.wikipedia.org/wiki/Cube_(1997_film)"
+ },
+ {
+  "id": 148,
+  "type": "film",
+  "title": "Человек с Земли",
+  "original": "The Man from Earth",
+  "year": 2007,
+  "country": "США",
+  "duration": 87,
+  "genres": [
+   "sf",
+   "mb",
+   "dr"
+  ],
+  "description": "Профессор на прощальной вечеринке говорит коллегам, что ему 14 тысяч лет. Весь фильм происходит в одной комнате, но оторваться нельзя.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Man_from_Earth"
+ },
+ {
+  "id": 149,
+  "type": "film",
+  "title": "Тёмный город",
+  "original": "Dark City",
+  "year": 1998,
+  "country": "Австралия, США",
+  "duration": 100,
+  "genres": [
+   "sf",
+   "mb"
+  ],
+  "description": "Человек просыпается в ванной без памяти рядом с трупом. В этом городе всегда ночь, а в полночь все засыпают.",
+  "wiki": "https://en.wikipedia.org/wiki/Dark_City_(1998_film)"
+ },
+ {
+  "id": 150,
+  "type": "film",
+  "title": "Контакт",
+  "original": "Contact",
+  "year": 1997,
+  "country": "США",
+  "duration": 149,
+  "genres": [
+   "sf",
+   "dr"
+  ],
+  "description": "Астроном ловит радиосигнал с Веги, и в нём инструкция по постройке какой-то машины. Джоди Фостер и спор о вере и науке.",
+  "wiki": "https://en.wikipedia.org/wiki/Contact_(1997_American_film)"
+ },
+ {
+  "id": 151,
+  "type": "film",
+  "title": "Пекло",
+  "original": "Sunshine",
+  "year": 2007,
+  "country": "Великобритания, США",
+  "duration": 108,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "Солнце гаснет, и экипаж корабля летит сбросить в него бомбу, чтобы снова зажечь. Предыдущий экипаж пропал без вести.",
+  "wiki": "https://ru.wikipedia.org/wiki/Пекло_(фильм,_2007)"
+ },
+ {
+  "id": 152,
+  "type": "film",
+  "title": "Хроника",
+  "original": "Chronicle",
+  "year": 2012,
+  "country": "США, Великобритания",
+  "duration": 83,
+  "genres": [
+   "sf"
+  ],
+  "description": "Трое школьников находят в яме что-то светящееся и получают телекинез. Сначала приколы, а потом у одного начинает сносить крышу.",
+  "wiki": "https://en.wikipedia.org/wiki/Chronicle_(film)"
+ },
+ {
+  "id": 153,
+  "type": "film",
+  "title": "Специальный полуночный выпуск",
+  "original": "Midnight Special",
+  "year": 2016,
+  "country": "США",
+  "duration": 112,
+  "genres": [
+   "sf",
+   "dr"
+  ],
+  "description": "Отец бежит с восьмилетним сыном, у которого необычные способности, а за ними ФБР и секта. Мальчик носит очки для плавания не просто так.",
+  "wiki": "https://en.wikipedia.org/wiki/Midnight_Special_(film)"
+ },
+ {
+  "id": 154,
+  "type": "film",
+  "title": "Окча",
+  "original": "Okja",
+  "year": 2017,
+  "country": "США, Южная Корея",
+  "duration": 121,
+  "genres": [
+   "sf",
+   "ad"
+  ],
+  "description": "Девочка в корейских горах растит огромную генномодифицированную свинью. Корпорация хочет забрать её назад.",
+  "wiki": "https://en.wikipedia.org/wiki/Okja"
+ },
+ {
+  "id": 155,
+  "type": "film",
+  "title": "Ведьмина служба доставки",
+  "original": "魔女の宅急便",
+  "year": 1989,
+  "country": "Япония",
+  "duration": 103,
+  "genres": [
+   "an",
+   "cz",
+   "ad"
+  ],
+  "description": "Юной ведьме по традиции надо прожить год одной в незнакомом городе, и она открывает доставку на метле. С говорящим чёрным котом Дзидзи.",
+  "wiki": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service"
+ },
+ {
+  "id": 156,
+  "type": "film",
+  "title": "Порко Россо",
+  "original": "紅の豚",
+  "year": 1992,
+  "country": "Япония",
+  "duration": 92,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Италия между войнами, бывший ас-лётчик со свиной головой охотится за воздушными пиратами над Адриатикой. Миядзаки для взрослых.",
+  "wiki": "https://en.wikipedia.org/wiki/Porco_Rosso"
+ },
+ {
+  "id": 157,
+  "type": "film",
+  "title": "Шёпот сердца",
+  "original": "耳をすませば",
+  "year": 1995,
+  "country": "Япония",
+  "duration": 111,
+  "genres": [
+   "an",
+   "lo",
+   "cz"
+  ],
+  "description": "Школьница-книжница замечает, что все библиотечные книги до неё брал один и тот же мальчик. Тёплое аниме про первую любовь и поиски себя.",
+  "wiki": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart"
+ },
+ {
+  "id": 158,
+  "type": "film",
+  "title": "Сказание о принцессе Кагуя",
+  "original": "かぐや姫の物語",
+  "year": 2013,
+  "country": "Япония",
+  "duration": 137,
+  "genres": [
+   "an",
+   "dr"
+  ],
+  "description": "Бамбукоруб находит в стебле крошечную девочку, которая растёт с бешеной скоростью. Нарисовано как акварель на рисовой бумаге.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)"
+ },
+ {
+  "id": 159,
+  "type": "film",
+  "title": "Форма голоса",
+  "original": "映画 聲の形",
+  "year": 2016,
+  "country": "Япония",
+  "duration": 129,
+  "genres": [
+   "an",
+   "dr"
+  ],
+  "description": "В младших классах парень травил глухую одноклассницу, а теперь, став изгоем, хочет всё исправить. Тяжело, но очень светло.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Silent_Voice_(film)"
+ },
+ {
+  "id": 160,
+  "type": "film",
+  "title": "Твоё имя",
+  "original": "君の名は。",
+  "year": 2016,
+  "country": "Япония",
+  "duration": 106,
+  "genres": [
+   "an",
+   "lo",
+   "mb"
+  ],
+  "description": "Школьница из глухой деревни и парень из Токио начинают просыпаться в телах друг друга. Они оставляют друг другу записки, а потом всё становится сложнее.",
+  "wiki": "https://en.wikipedia.org/wiki/Your_Name"
+ },
+ {
+  "id": 161,
+  "type": "film",
+  "title": "Дитя погоды",
+  "original": "天気の子",
+  "year": 2019,
+  "country": "Япония",
+  "duration": 112,
+  "genres": [
+   "an",
+   "lo"
+  ],
+  "description": "Сбежавший из дома парень в дождливом Токио встречает девушку, которая молитвой разгоняет тучи. На этом можно заработать, думают они.",
+  "wiki": "https://en.wikipedia.org/wiki/Weathering_with_You"
+ },
+ {
+  "id": 162,
+  "type": "film",
+  "title": "Девочка, покорившая время",
+  "original": "時をかける少女",
+  "year": 2006,
+  "country": "Япония",
+  "duration": 100,
+  "genres": [
+   "an",
+   "lo",
+   "sf"
+  ],
+  "description": "Школьница случайно учится прыгать во времени и сначала тратит это на караоке и пудинги. Пока не понимает, что каждый прыжок что-то меняет.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Girl_Who_Leapt_Through_Time_(2006_film)"
+ },
+ {
+  "id": 163,
+  "type": "film",
+  "title": "Летние войны",
+  "original": "サマーウォーズ",
+  "year": 2009,
+  "country": "Япония",
+  "duration": 114,
+  "genres": [
+   "an",
+   "sf",
+   "ad"
+  ],
+  "description": "Школьник-математик едет с девушкой на юбилей её прабабушки и случайно взламывает систему, которой живёт весь мир. Огромная семья против ИИ.",
+  "wiki": "https://en.wikipedia.org/wiki/Summer_Wars"
+ },
+ {
+  "id": 164,
+  "type": "film",
+  "title": "Истинная грусть",
+  "original": "パーフェクトブルー",
+  "year": 1997,
+  "country": "Япония",
+  "duration": 81,
+  "genres": [
+   "an",
+   "th",
+   "mb"
+  ],
+  "description": "Поп-идол уходит из группы в актрисы, и за ней начинает следить кто-то, кто ведёт сайт от её имени. Аниме-триллер, из которого вырос «Чёрный лебедь».",
+  "wiki": "https://en.wikipedia.org/wiki/Perfect_Blue"
+ },
+ {
+  "id": 165,
+  "type": "film",
+  "title": "Паприка",
+  "original": "パプリカ",
+  "year": 2006,
+  "country": "Япония",
+  "duration": 90,
+  "genres": [
+   "an",
+   "mb",
+   "sf"
+  ],
+  "description": "Учёные изобрели прибор, чтобы входить в чужие сны, и его украли. Сны начинают просачиваться в реальность, с парадами холодильников.",
+  "wiki": "https://en.wikipedia.org/wiki/Paprika_(2006_film)"
+ },
+ {
+  "id": 166,
+  "type": "film",
+  "title": "Однажды в Токио",
+  "original": "東京ゴッドファーザーズ",
+  "year": 2003,
+  "country": "Япония",
+  "duration": 88,
+  "genres": [
+   "an",
+   "co",
+   "cz"
+  ],
+  "description": "В рождественскую ночь трое бездомных находят на помойке младенца и решают сами найти его мать. Смешно, трогательно, очень рождественски.",
+  "wiki": "https://en.wikipedia.org/wiki/Tokyo_Godfathers"
+ },
+ {
+  "id": 167,
+  "type": "film",
+  "title": "Волчьи дети Амэ и Юки",
+  "original": "おおかみこどもの雨と雪",
+  "year": 2012,
+  "country": "Япония",
+  "duration": 117,
+  "genres": [
+   "an",
+   "cz",
+   "dr"
+  ],
+  "description": "Студентка влюбляется в человека-волка, а потом одна растит двоих детей, которые превращаются в волчат. Они переезжают в деревню, подальше от любопытных.",
+  "wiki": "https://en.wikipedia.org/wiki/Wolf_Children"
+ },
+ {
+  "id": 168,
+  "type": "film",
+  "title": "Жозе, тигр и рыба",
+  "original": "ジョゼと虎と魚たち",
+  "year": 2020,
+  "country": "Япония",
+  "duration": 98,
+  "genres": [
+   "an",
+   "lo"
+  ],
+  "description": "Студент-ныряльщик устраивается присматривать за девушкой в инвалидной коляске, которая почти не выходит из дома. Характер у неё такой, что держись.",
+  "wiki": "https://en.wikipedia.org/wiki/Josee,_the_Tiger_and_the_Fish_(2020_film)"
+ },
+ {
+  "id": 169,
+  "type": "film",
+  "title": "Судзумэ, закрывающая двери",
+  "original": "すずめの戸締まり",
+  "year": 2022,
+  "country": "Япония",
+  "duration": 122,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Школьница помогает парню закрывать двери, через которые на Японию лезет бедствие, а его превращают в детский стульчик. Роуд-муви по всей стране.",
+  "wiki": "https://en.wikipedia.org/wiki/Suzume"
+ },
+ {
+  "id": 170,
+  "type": "film",
+  "title": "Клаус",
+  "original": "Klaus",
+  "year": 2019,
+  "country": "Испания",
+  "duration": 96,
+  "genres": [
+   "an",
+   "cz",
+   "co"
+  ],
+  "description": "Ленивого сына почтмейстера отправляют на остров, где все враждуют, и он должен отправить шесть тысяч писем. Тут ему помогает отшельник-игрушечник.",
+  "wiki": "https://en.wikipedia.org/wiki/Klaus_(film)"
+ },
+ {
+  "id": 171,
+  "type": "film",
+  "title": "Песнь моря",
+  "original": "Song of the Sea",
+  "year": 2014,
+  "country": "Люксембург, Франция",
+  "duration": 93,
+  "genres": [
+   "an",
+   "cz",
+   "ad"
+  ],
+  "description": "Мальчик и его маленькая сестрёнка, которая молчит, бегут от бабушки к морю. Ирландские сказки про шелки, красивые до слёз.",
+  "wiki": "https://ru.wikipedia.org/wiki/Песнь_моря"
+ },
+ {
+  "id": 172,
+  "type": "film",
+  "title": "Легенда о волках",
+  "original": "Wolfwalkers",
+  "year": 2020,
+  "country": "Ирландия, Люксембург",
+  "duration": 103,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Дочь охотника из Англии в Ирландии XVII века знакомится с девочкой, которая во сне превращается в волка. Отец должен перебить всех волков.",
+  "wiki": "https://en.wikipedia.org/wiki/Wolfwalkers"
+ },
+ {
+  "id": 173,
+  "type": "film",
+  "title": "Коралина в Стране Кошмаров",
+  "original": "Coraline",
+  "year": 2009,
+  "country": "США",
+  "duration": 101,
+  "genres": [
+   "an",
+   "ho",
+   "ad"
+  ],
+  "description": "Девочка находит в новом доме маленькую дверь в квартиру, где другая мама добрее и ужин вкуснее. Только у неё пуговицы вместо глаз.",
+  "wiki": "https://en.wikipedia.org/wiki/Coraline_(film)"
+ },
+ {
+  "id": 174,
+  "type": "film",
+  "title": "Кубо. Легенда о самурае",
+  "original": "Kubo and the Two Strings",
+  "year": 2016,
+  "country": "США",
+  "duration": 101,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Мальчик с одним глазом оживляет оригами игрой на сямисэне, а за ним охотятся злобные тётушки. С ним обезьяна и жук-самурай.",
+  "wiki": "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings"
+ },
+ {
+  "id": 175,
+  "type": "film",
+  "title": "Митчеллы против машин",
+  "original": "The Mitchells vs. The Machines",
+  "year": 2021,
+  "country": "США, Гонконг",
+  "duration": 113,
+  "genres": [
+   "an",
+   "co",
+   "sf"
+  ],
+  "description": "Семья везёт дочь в киношколу через всю страну, и тут гаджеты восстают против человечества. Спасать мир придётся самой нелепой семье.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines"
+ },
+ {
+  "id": 176,
+  "type": "film",
+  "title": "Стальной гигант",
+  "original": "The Iron Giant",
+  "year": 1999,
+  "country": "США",
+  "duration": 86,
+  "genres": [
+   "an",
+   "sf",
+   "cz"
+  ],
+  "description": "1957 год, мальчик находит в лесу огромного робота, который упал с неба и ест металл. Правительство уже ищет.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+ },
+ {
+  "id": 177,
+  "type": "film",
+  "title": "Мэри и Макс",
+  "original": "Mary and Max",
+  "year": 2009,
+  "country": "Австралия",
+  "duration": 90,
+  "genres": [
+   "an",
+   "dr"
+  ],
+  "description": "Одинокая восьмилетняя девочка из Мельбурна наугад пишет письмо одинокому сорокачетырёхлетнему мужчине из Нью-Йорка. Переписка длится двадцать лет.",
+  "wiki": "https://en.wikipedia.org/wiki/Mary_and_Max"
+ },
+ {
+  "id": 178,
+  "type": "film",
+  "title": "Персеполис",
+  "original": "Persepolis",
+  "year": 2007,
+  "country": "Франция, США",
+  "duration": 95,
+  "genres": [
+   "an",
+   "dr"
+  ],
+  "description": "Девочка из Тегерана взрослеет во время исламской революции и войны, слушает Iron Maiden и спорит со всеми. Чёрно-белая анимация по комиксу.",
+  "wiki": "https://en.wikipedia.org/wiki/Persepolis_(film)"
+ },
+ {
+  "id": 179,
+  "type": "film",
+  "title": "Трио из Бельвилля",
+  "original": "Les Triplettes de Belleville",
+  "year": 2003,
+  "country": "Канада, Франция",
+  "duration": 77,
+  "genres": [
+   "an",
+   "co"
+  ],
+  "description": "Велогонщика похищают во время Тур де Франс, и бабушка с собакой едут его спасать. Им помогают три старенькие джазовые певицы.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Triplets_of_Belleville"
+ },
+ {
+  "id": 180,
+  "type": "film",
+  "title": "Эрнест и Селестина",
+  "original": "Ernest et Célestine",
+  "year": 2012,
+  "country": "Бельгия, Франция",
+  "duration": 77,
+  "genres": [
+   "an",
+   "cz"
+  ],
+  "description": "Мышка, которая не хочет быть стоматологом, дружит с медведем, который хочет быть музыкантом. Медведи и мыши враги, и им это не нравится.",
+  "wiki": "https://en.wikipedia.org/wiki/Ernest_&_Celestine"
+ },
+ {
+  "id": 181,
+  "type": "film",
+  "title": "Поток",
+  "original": "Straume",
+  "year": 2024,
+  "country": "Латвия, Франция",
+  "duration": 80,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Мир затопило, и кот пережидает потоп на лодке с капибарой, лемуром, собакой и птицей. Без единого слова, а Оскар взял.",
+  "wiki": "https://en.wikipedia.org/wiki/Flow_(2024_film)"
+ },
+ {
+  "id": 182,
+  "type": "film",
+  "title": "Дикий робот",
+  "original": "The Wild Robot",
+  "year": 2024,
+  "country": "США",
+  "duration": 102,
+  "genres": [
+   "an",
+   "ad",
+   "cz"
+  ],
+  "description": "Робот после крушения оказывается на диком острове и становится мамой для осиротевшего гусёнка. Плакать будут все, даже кто не плачет.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Wild_Robot"
+ },
+ {
+  "id": 183,
+  "type": "film",
+  "title": "Кот в сапогах 2: Последнее желание",
+  "original": "Puss in Boots: The Last Wish",
+  "year": 2022,
+  "country": "США",
+  "duration": 100,
+  "genres": [
+   "an",
+   "co",
+   "ad"
+  ],
+  "description": "Кот потратил восемь из девяти жизней и впервые боится. Он идёт за звездой желаний, а за ним идёт волк.",
+  "wiki": "https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish"
+ },
+ {
+  "id": 184,
+  "type": "film",
+  "title": "Дикая планета",
+  "original": "La Planète sauvage",
+  "year": 1973,
+  "country": "Франция, Чехословакия",
+  "duration": 72,
+  "genres": [
+   "an",
+   "sf",
+   "mb"
+  ],
+  "description": "На чужой планете гигантские синие драги держат крошечных людей как питомцев. Один из питомцев сбегает и учится.",
+  "wiki": "https://en.wikipedia.org/wiki/Fantastic_Planet"
+ },
+ {
+  "id": 185,
+  "type": "film",
+  "title": "Уоллес и Громит: Проклятие кролика-оборотня",
+  "original": "Wallace & Gromit: The Curse of the Were-Rabbit",
+  "year": 2005,
+  "country": "Великобритания, США",
+  "duration": 85,
+  "genres": [
+   "an",
+   "co",
+   "cz"
+  ],
+  "description": "Изобретатель и его молчаливый пёс ловят кроликов на грядках перед конкурсом гигантских овощей. А по ночам кто-то жрёт огороды.",
+  "wiki": "https://ru.wikipedia.org/wiki/Уоллес_и_Громит:_Проклятие_кролика-оборотня"
+ },
+ {
+  "id": 186,
+  "type": "film",
+  "title": "Побег из курятника",
+  "original": "Chicken Run",
+  "year": 2000,
+  "country": "Великобритания, США",
+  "duration": 81,
+  "genres": [
+   "an",
+   "co",
+   "ad"
+  ],
+  "description": "Курицы на ферме в Йоркшире пытаются сбежать, пока хозяйка не сделала из них пироги. Петух-циркач обещает научить их летать.",
+  "wiki": "https://ru.wikipedia.org/wiki/Побег_из_курятника"
+ },
+ {
+  "id": 187,
+  "type": "film",
+  "title": "Сырое",
+  "original": "Grave",
+  "year": 2016,
+  "country": "Франция, Бельгия",
+  "duration": 99,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "Вегетарианка поступает в ветеринарную академию, и на посвящении её заставляют съесть сырую почку. Ей понравилось. Даже слишком.",
+  "wiki": "https://en.wikipedia.org/wiki/Raw_(film)"
+ },
+ {
+  "id": 188,
+  "type": "film",
+  "title": "Скрытое",
+  "original": "Caché",
+  "year": 2005,
+  "country": "Франция, Германия",
+  "duration": 117,
+  "genres": [
+   "th",
+   "mb"
+  ],
+  "description": "Семья телеведущего получает кассеты, на которых кто-то снимает их дом. Потом кассеты становятся личнее.",
+  "wiki": "https://en.wikipedia.org/wiki/Caché_(film)"
+ },
+ {
+  "id": 189,
+  "type": "film",
+  "title": "Не говори никому",
+  "original": "Ne le dis à personne",
+  "year": 2006,
+  "country": "Франция",
+  "duration": 131,
+  "genres": [
+   "th",
+   "de"
+  ],
+  "description": "Через восемь лет после убийства жены врач получает письмо, на видео в котором она жива. И теперь его подозревают в двух убийствах.",
+  "wiki": "https://en.wikipedia.org/wiki/Tell_No_One"
+ },
+ {
+  "id": 190,
+  "type": "film",
+  "title": "Хористы",
+  "original": "Les Choristes",
+  "year": 2004,
+  "country": "Франция, Швейцария",
+  "duration": 93,
+  "genres": [
+   "dr",
+   "cz"
+  ],
+  "description": "Безработный учитель музыки попадает в интернат для трудных мальчиков и собирает из них хор. Голоса, которые запомнятся.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Chorus_(2004_film)"
+ },
+ {
+  "id": 191,
+  "type": "film",
+  "title": "Имя",
+  "original": "Le Prénom",
+  "year": 2012,
+  "country": "Франция, Бельгия",
+  "duration": 109,
+  "genres": [
+   "co"
+  ],
+  "description": "На семейном ужине будущий отец объявляет имя сына, и вечер летит в тартарары. Начинается с одной шутки, а заканчивается вскрытием старых обид.",
+  "wiki": "https://en.wikipedia.org/wiki/What's_in_a_Name?_(2012_film)"
+ },
+ {
+  "id": 192,
+  "type": "film",
+  "title": "Ужин с придурком",
+  "original": "Le Dîner de cons",
+  "year": 1998,
+  "country": "Франция",
+  "duration": 80,
+  "genres": [
+   "co"
+  ],
+  "description": "Богачи по средам устраивают ужин, на который каждый приводит придурка для смеха. В этот раз придурок у издателя попался особенный.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Dinner_Game"
+ },
+ {
+  "id": 193,
+  "type": "film",
+  "title": "Бобро поржаловать!",
+  "original": "Bienvenue chez les Ch'tis",
+  "year": 2008,
+  "country": "Франция",
+  "duration": 106,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Начальника почты в наказание отправляют на крайний север Франции, где холодно и говорят на странном диалекте. Он ехал как в ссылку.",
+  "wiki": "https://en.wikipedia.org/wiki/Welcome_to_the_Sticks"
+ },
+ {
+  "id": 194,
+  "type": "film",
+  "title": "Портрет девушки в огне",
+  "original": "Portrait de la jeune fille en feu",
+  "year": 2019,
+  "country": "Франция",
+  "duration": 121,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "XVIII век, художница приезжает на остров тайно написать портрет невесты, которая отказывается позировать. Каждый кадр как картина.",
+  "wiki": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire"
+ },
+ {
+  "id": 195,
+  "type": "film",
+  "title": "Анатомия падения",
+  "original": "Anatomie d'une chute",
+  "year": 2023,
+  "country": "Франция",
+  "duration": 150,
+  "genres": [
+   "de",
+   "dr"
+  ],
+  "description": "Писательницу обвиняют в смерти мужа, который упал из окна их дома в Альпах. Единственный свидетель их слепой сын.",
+  "wiki": "https://en.wikipedia.org/wiki/Anatomy_of_a_Fall"
+ },
+ {
+  "id": 196,
+  "type": "film",
+  "title": "Пожары",
+  "original": "Incendies",
+  "year": 2010,
+  "country": "Канада, Франция",
+  "duration": 133,
+  "genres": [
+   "dr",
+   "mb"
+  ],
+  "description": "После смерти матери близнецы получают два письма: одно отцу, которого они считали мёртвым, и одно брату, о котором не знали. Ехать придётся на Ближний Восток.",
+  "wiki": "https://en.wikipedia.org/wiki/Incendies"
+ },
+ {
+  "id": 197,
+  "type": "film",
+  "title": "Тайна в его глазах",
+  "original": "El secreto de sus ojos",
+  "year": 2009,
+  "country": "Аргентина, Испания",
+  "duration": 129,
+  "genres": [
+   "de",
+   "lo",
+   "dr"
+  ],
+  "description": "Отставной следователь из Буэнос-Айреса пишет роман о деле 25-летней давности, которое не отпускает. И о женщине, которую он так и не позвал.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes"
+ },
+ {
+  "id": 198,
+  "type": "film",
+  "title": "Дикие истории",
+  "original": "Relatos salvajes",
+  "year": 2014,
+  "country": "Аргентина, Испания",
+  "duration": 122,
+  "genres": [
+   "co",
+   "cr"
+  ],
+  "description": "Шесть историй про людей, у которых кончилось терпение: на трассе, в самолёте, на свадьбе. Чёрная комедия, очень смешно и неприятно узнаваемо.",
+  "wiki": "https://en.wikipedia.org/wiki/Wild_Tales_(film)"
+ },
+ {
+  "id": 199,
+  "type": "film",
+  "title": "Девять королев",
+  "original": "Nueve reinas",
+  "year": 2000,
+  "country": "Аргентина",
+  "duration": 109,
+  "genres": [
+   "cr",
+   "co"
+  ],
+  "description": "Два мошенника из Буэнос-Айреса за один день пытаются продать коллекционеру поддельные редкие марки. Кто кого обманывает, понять трудно.",
+  "wiki": "https://en.wikipedia.org/wiki/Nine_Queens"
+ },
+ {
+  "id": 200,
+  "type": "film",
+  "title": "Невидимый гость",
+  "original": "Contratiempo",
+  "year": 2016,
+  "country": "Испания",
+  "duration": 106,
+  "genres": [
+   "de",
+   "th"
+  ],
+  "description": "Успешный бизнесмен просыпается в номере отеля рядом с мёртвой любовницей. У него одна ночь, чтобы с адвокатом выстроить защиту.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Invisible_Guest"
+ },
+ {
+  "id": 201,
+  "type": "film",
+  "title": "Тело",
+  "original": "El cuerpo",
+  "year": 2012,
+  "country": "Испания",
+  "duration": 107,
+  "genres": [
+   "de",
+   "th"
+  ],
+  "description": "Из морга пропадает тело богатой женщины, а её муж, который её убил, начинает получать сообщения. Одна ночь в морге.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Body_(2012_film)"
+ },
+ {
+  "id": 202,
+  "type": "film",
+  "title": "Приют",
+  "original": "El orfanato",
+  "year": 2007,
+  "country": "Испания, Мексика",
+  "duration": 101,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "Женщина возвращается в приют, где выросла, чтобы открыть дом для детей. Её сын начинает играть с невидимыми друзьями.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Orphanage_(2007_film)"
+ },
+ {
+  "id": 203,
+  "type": "film",
+  "title": "Репортаж",
+  "original": "REC",
+  "year": 2007,
+  "country": "Испания",
+  "duration": 75,
+  "genres": [
+   "ho"
+  ],
+  "description": "Тележурналистка снимает ночную смену пожарных, и их вызывают в жилой дом. Дом закрывают на карантин изнутри.",
+  "wiki": "https://en.wikipedia.org/wiki/Rec_(film)"
+ },
+ {
+  "id": 204,
+  "type": "film",
+  "title": "Платформа",
+  "original": "El hoyo",
+  "year": 2019,
+  "country": "Испания",
+  "duration": 94,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "Вертикальная тюрьма, где еду опускают на платформе сверху вниз. Те, кто наверху, едят всё. А внизу...",
+  "wiki": "https://en.wikipedia.org/wiki/The_Platform_(film)"
+ },
+ {
+  "id": 205,
+  "type": "film",
+  "title": "Возвращение",
+  "original": "Volver",
+  "year": 2006,
+  "country": "Испания",
+  "duration": 121,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Женщина прячет тело мужа в морозилке ресторана, а её давно умершая мать, кажется, вернулась. Альмодовар, Пенелопа Крус и много красного.",
+  "wiki": "https://en.wikipedia.org/wiki/Volver"
+ },
+ {
+  "id": 206,
+  "type": "film",
+  "title": "Гуд бай, Ленин!",
+  "original": "Good Bye, Lenin!",
+  "year": 2003,
+  "country": "Германия",
+  "duration": 125,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Мама-коммунистка выходит из комы после падения Берлинской стены, и сын прячет от неё, что ГДР больше нет. Приходится снимать фейковые новости.",
+  "wiki": "https://en.wikipedia.org/wiki/Good_Bye,_Lenin!"
+ },
+ {
+  "id": 207,
+  "type": "film",
+  "title": "Беги, Лола, беги",
+  "original": "Lola rennt",
+  "year": 1998,
+  "country": "Германия",
+  "duration": 81,
+  "genres": [
+   "th",
+   "mb"
+  ],
+  "description": "У Лолы двадцать минут, чтобы найти сто тысяч марок и спасти парня. Три попытки, каждая немного иначе.",
+  "wiki": "https://en.wikipedia.org/wiki/Run_Lola_Run"
+ },
+ {
+  "id": 208,
+  "type": "film",
+  "title": "Виктория",
+  "original": "Victoria",
+  "year": 2015,
+  "country": "Германия",
+  "duration": 140,
+  "genres": [
+   "th",
+   "cr"
+  ],
+  "description": "Испанка в Берлине уходит из клуба с четырьмя парнями, и к утру она уже в ограблении. Снято одним дублем, два часа без склеек.",
+  "wiki": "https://en.wikipedia.org/wiki/Victoria_(2015_film)"
+ },
+ {
+  "id": 209,
+  "type": "film",
+  "title": "Эксперимент 2: Волна",
+  "original": "Die Welle",
+  "year": 2008,
+  "country": "Германия",
+  "duration": 107,
+  "genres": [
+   "dr",
+   "th"
+  ],
+  "description": "Школьный учитель на неделе об автократии устраивает эксперимент и создаёт в классе движение. За пять дней оно выходит из-под контроля.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Wave_(2008_film)"
+ },
+ {
+  "id": 210,
+  "type": "film",
+  "title": "Душевная кухня",
+  "original": "Soul Kitchen",
+  "year": 2009,
+  "country": "Германия, Франция",
+  "duration": 100,
+  "genres": [
+   "co"
+  ],
+  "description": "Хозяин забегаловки в Гамбурге нанимает сумасшедшего шефа, и ресторан внезапно становится модным. А у хозяина болит спина и девушка уехала в Шанхай.",
+  "wiki": "https://en.wikipedia.org/wiki/Soul_Kitchen_(film)"
+ },
+ {
+  "id": 211,
+  "type": "film",
+  "title": "Охотники за головами",
+  "original": "Hodejegerne",
+  "year": 2011,
+  "country": "Норвегия, Германия",
+  "duration": 98,
+  "genres": [
+   "th",
+   "cr"
+  ],
+  "description": "Норвежский хедхантер ворует картины, чтобы содержать жену. Новая жертва оказывается бывшим спецназовцем, и тут всё идёт не так.",
+  "wiki": "https://en.wikipedia.org/wiki/Headhunters_(film)"
+ },
+ {
+  "id": 212,
+  "type": "film",
+  "title": "Худший человек на свете",
+  "original": "Verdens verste menneske",
+  "year": 2021,
+  "country": "Норвегия, Франция",
+  "duration": 121,
+  "genres": [
+   "lo",
+   "dr",
+   "co"
+  ],
+  "description": "Юлие почти тридцать, она меняет профессии и парней, пытаясь понять, кем быть. Есть сцена, где замирает весь Осло, и она бежит к другому.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Worst_Person_in_the_World"
+ },
+ {
+  "id": 213,
+  "type": "film",
+  "title": "Охотники на троллей",
+  "original": "Trolljegeren",
+  "year": 2010,
+  "country": "Норвегия",
+  "duration": 103,
+  "genres": [
+   "ho",
+   "co"
+  ],
+  "description": "Студенты снимают документалку про браконьера, а он оказывается охотником на троллей в норвежских лесах. Правительство всё скрывает.",
+  "wiki": "https://en.wikipedia.org/wiki/Trollhunter"
+ },
+ {
+  "id": 214,
+  "type": "film",
+  "title": "Вторая жизнь Уве",
+  "original": "En man som heter Ove",
+  "year": 2015,
+  "country": "Швеция",
+  "duration": 116,
+  "genres": [
+   "dr",
+   "co",
+   "cz"
+  ],
+  "description": "Уве ворчит, следит за порядком во дворе и пытается уйти из жизни, но соседи всё время мешают. Особенно новая беременная соседка.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Man_Called_Ove_(film)"
+ },
+ {
+  "id": 215,
+  "type": "film",
+  "title": "Впусти меня",
+  "original": "Låt den rätte komma in",
+  "year": 2008,
+  "country": "Швеция",
+  "duration": 110,
+  "genres": [
+   "ho",
+   "lo"
+  ],
+  "description": "Затравленный мальчик из пригорода Стокгольма дружит с новой соседкой, которая выходит только ночью. Нежная и жуткая история.",
+  "wiki": "https://en.wikipedia.org/wiki/Let_the_Right_One_In_(film)"
+ },
+ {
+  "id": 216,
+  "type": "film",
+  "title": "Форс-мажор",
+  "original": "Turist",
+  "year": 2014,
+  "country": "Швеция, Франция",
+  "duration": 120,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Шведская семья на горнолыжном курорте, на ресторан идёт лавина, и папа убегает, схватив телефон, а не детей. Лавина прошла мимо, а вопрос остался.",
+  "wiki": "https://en.wikipedia.org/wiki/Force_Majeure_(film)"
+ },
+ {
+  "id": 217,
+  "type": "film",
+  "title": "Столетний старик, который вылез в окно и исчез",
+  "original": "Hundraåringen som klev ut genom fönstret och försvann",
+  "year": 2013,
+  "country": "Швеция",
+  "duration": 115,
+  "genres": [
+   "co",
+   "ad"
+  ],
+  "description": "В свой сотый день рождения дедушка вылезает из окна дома престарелых и случайно уезжает с чемоданом денег банды. Параллельно он вспоминает, как бывал во всех событиях века.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Hundred-Year-Old_Man_Who_Climbed_Out_of_the_Window_and_Disappeared_(film)"
+ },
+ {
+  "id": 218,
+  "type": "film",
+  "title": "На границе миров",
+  "original": "Gräns",
+  "year": 2018,
+  "country": "Швеция, Дания",
+  "duration": 101,
+  "genres": [
+   "mb",
+   "dr"
+  ],
+  "description": "Таможенница чует страх и вину людей носом. Однажды она встречает мужчину, который похож на неё.",
+  "wiki": "https://en.wikipedia.org/wiki/Border_(2018_Swedish_film)"
+ },
+ {
+  "id": 219,
+  "type": "film",
+  "title": "Идеальные незнакомцы",
+  "original": "Perfetti sconosciuti",
+  "year": 2016,
+  "country": "Италия",
+  "duration": 97,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Друзья на ужине решают играть: все телефоны на стол, каждое сообщение и звонок читаем вслух. Отличная идея, ничего не может пойти не так.",
+  "wiki": "https://en.wikipedia.org/wiki/Perfect_Strangers_(2016_film)"
+ },
+ {
+  "id": 220,
+  "type": "film",
+  "title": "Великая красота",
+  "original": "La grande bellezza",
+  "year": 2013,
+  "country": "Италия, Франция",
+  "duration": 142,
+  "genres": [
+   "dr"
+  ],
+  "description": "Светский журналист отмечает 65 лет на крыше в Риме и задумывается, на что потратил жизнь. Рим красивее, чем в рекламе.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Great_Beauty"
+ },
+ {
+  "id": 221,
+  "type": "film",
+  "title": "Зови меня своим именем",
+  "original": "Call Me by Your Name",
+  "year": 2017,
+  "country": "Италия, США",
+  "duration": 132,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Лето 1983 года на севере Италии, семнадцатилетний Элио влюбляется в аспиранта отца. Солнце, абрикосы и пианино.",
+  "wiki": "https://en.wikipedia.org/wiki/Call_Me_by_Your_Name_(film)"
+ },
+ {
+  "id": 222,
+  "type": "film",
+  "title": "Залечь на дно в Брюгге",
+  "original": "In Bruges",
+  "year": 2008,
+  "country": "Великобритания, США",
+  "duration": 108,
+  "genres": [
+   "co",
+   "cr"
+  ],
+  "description": "Двух киллеров после неудачного дела отправляют переждать в Брюгге. Один в восторге от средневековья, второй ненавидит это всё.",
+  "wiki": "https://en.wikipedia.org/wiki/In_Bruges"
+ },
+ {
+  "id": 223,
+  "type": "film",
+  "title": "Банши Инишерина",
+  "original": "The Banshees of Inisherin",
+  "year": 2022,
+  "country": "Ирландия, Великобритания",
+  "duration": 114,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "На ирландском острове в 1923 году лучший друг вдруг перестаёт разговаривать с Падриком. Просто потому что он скучный.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Banshees_of_Inisherin"
+ },
+ {
+  "id": 224,
+  "type": "film",
+  "title": "Семь психопатов",
+  "original": "Seven Psychopaths",
+  "year": 2012,
+  "country": "Великобритания, США",
+  "duration": 110,
+  "genres": [
+   "co",
+   "cr"
+  ],
+  "description": "Сценарист пишет сценарий «Семь психопатов», а друзья, промышляющие похищениями собак, крадут ши-тцу у гангстера. Психопатов становится больше семи.",
+  "wiki": "https://ru.wikipedia.org/wiki/Семь_психопатов"
+ },
+ {
+  "id": 225,
+  "type": "film",
+  "title": "Три билборда на границе Эббинга, Миссури",
+  "original": "Three Billboards Outside Ebbing, Missouri",
+  "year": 2017,
+  "country": "США, Великобритания",
+  "duration": 115,
+  "genres": [
+   "dr",
+   "cr",
+   "co"
+  ],
+  "description": "Мать, у которой убили дочь, арендует три билборда у дороги, чтобы пристыдить шерифа. Городку это не нравится.",
+  "wiki": "https://en.wikipedia.org/wiki/Three_Billboards_Outside_Ebbing,_Missouri"
+ },
+ {
+  "id": 226,
+  "type": "film",
+  "title": "Типа крутые легавые",
+  "original": "Hot Fuzz",
+  "year": 2007,
+  "country": "Великобритания, Франция",
+  "duration": 121,
+  "genres": [
+   "co",
+   "de"
+  ],
+  "description": "Лучшего полицейского Лондона ссылают в тихую деревню, где все улыбаются. Только жители почему-то гибнут в несчастных случаях.",
+  "wiki": "https://ru.wikipedia.org/wiki/Типа_крутые_легавые"
+ },
+ {
+  "id": 227,
+  "type": "film",
+  "title": "Зомби по имени Шон",
+  "original": "Shaun of the Dead",
+  "year": 2004,
+  "country": "Великобритания, Франция",
+  "duration": 95,
+  "genres": [
+   "co",
+   "ho"
+  ],
+  "description": "Продавец Шон пытается вернуть девушку и наладить жизнь, а тем временем Лондон захватывают зомби. Он не сразу заметил.",
+  "wiki": "https://ru.wikipedia.org/wiki/Зомби_по_имени_Шон"
+ },
+ {
+  "id": 228,
+  "type": "film",
+  "title": "Армагеддец",
+  "original": "The World's End",
+  "year": 2013,
+  "country": "Великобритания, Япония",
+  "duration": 109,
+  "genres": [
+   "co",
+   "sf"
+  ],
+  "description": "Пять друзей возвращаются в родной городок, чтобы закончить паб-кроул из двенадцати пабов. По дороге оказывается, что в городе всех подменили.",
+  "wiki": "https://ru.wikipedia.org/wiki/Армагеддец"
+ },
+ {
+  "id": 229,
+  "type": "film",
+  "title": "Чужие на районе",
+  "original": "Attack the Block",
+  "year": 2011,
+  "country": "Великобритания, Франция",
+  "duration": 88,
+  "genres": [
+   "sf",
+   "co"
+  ],
+  "description": "Подростки из лондонских муниципальных домов отбиваются от инопланетных тварей в ночь фейерверков. Дебют Джона Бойеги.",
+  "wiki": "https://ru.wikipedia.org/wiki/Чужие_на_районе"
+ },
+ {
+  "id": 230,
+  "type": "film",
+  "title": "Субмарина",
+  "original": "Submarine",
+  "year": 2010,
+  "country": "Великобритания, США",
+  "duration": 97,
+  "genres": [
+   "co",
+   "lo"
+  ],
+  "description": "Пятнадцатилетний валлиец пытается одновременно потерять девственность и спасти брак родителей от соседа-гуру. Странный и очень обаятельный.",
+  "wiki": "https://en.wikipedia.org/wiki/Submarine_(2010_film)"
+ },
+ {
+  "id": 231,
+  "type": "film",
+  "title": "Голгофа",
+  "original": "Calvary",
+  "year": 2014,
+  "country": "Великобритания, Ирландия",
+  "duration": 102,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "На исповеди священнику говорят, что убьют его через неделю, за грехи другого. Неделя в ирландской деревне, где у всех свои демоны.",
+  "wiki": "https://en.wikipedia.org/wiki/Calvary_(2014_film)"
+ },
+ {
+  "id": 232,
+  "type": "film",
+  "title": "Однажды в Ирландии",
+  "original": "The Guard",
+  "year": 2011,
+  "country": "Ирландия, Великобритания",
+  "duration": 96,
+  "genres": [
+   "co",
+   "cr"
+  ],
+  "description": "Грубый деревенский полицейский и сухой агент ФБР вместе ловят наркоторговцев на западе Ирландии. Брендан Глисон вне конкуренции.",
+  "wiki": "https://ru.wikipedia.org/wiki/Однажды_в_Ирландии"
+ },
+ {
+  "id": 233,
+  "type": "film",
+  "title": "Бруклин",
+  "original": "Brooklyn",
+  "year": 2015,
+  "country": "Великобритания, Ирландия",
+  "duration": 112,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Девушка из ирландского городка в 50-х переезжает в Бруклин и влюбляется в итальянского сантехника. А потом приходится вернуться домой.",
+  "wiki": "https://ru.wikipedia.org/wiki/Бруклин_(фильм)"
+ },
+ {
+  "id": 234,
+  "type": "film",
+  "title": "Гордость",
+  "original": "Pride",
+  "year": 2014,
+  "country": "Великобритания, Франция",
+  "duration": 120,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "1984 год, лондонские геи и лесбиянки собирают деньги для бастующих шахтёров в Уэльсе. Шахтёры к такой помощи не готовы.",
+  "wiki": "https://en.wikipedia.org/wiki/Pride_(2014_film)"
+ },
+ {
+  "id": 235,
+  "type": "film",
+  "title": "Билли Эллиот",
+  "original": "Billy Elliot",
+  "year": 2000,
+  "country": "Великобритания",
+  "duration": 111,
+  "genres": [
+   "dr",
+   "cz"
+  ],
+  "description": "Сын шахтёра из северной Англии вместо бокса тайно ходит на балет. Отцу и брату, которые бастуют, это объяснить сложно.",
+  "wiki": "https://ru.wikipedia.org/wiki/Билли_Эллиот"
+ },
+ {
+  "id": 236,
+  "type": "film",
+  "title": "Святая Мод",
+  "original": "Saint Maud",
+  "year": 2019,
+  "country": "Великобритания",
+  "duration": 84,
+  "genres": [
+   "ho"
+  ],
+  "description": "Набожная сиделка ухаживает за умирающей танцовщицей и решает спасти её душу. Любой ценой.",
+  "wiki": "https://en.wikipedia.org/wiki/Saint_Maud"
+ },
+ {
+  "id": 237,
+  "type": "film",
+  "title": "Любовное настроение",
+  "original": "花樣年華",
+  "year": 2000,
+  "country": "Гонконг, Франция",
+  "duration": 98,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "Гонконг 1962 года, соседи по съёмным комнатам понимают, что их супруги изменяют им друг с другом. Платья, дождь и невысказанное.",
+  "wiki": "https://en.wikipedia.org/wiki/In_the_Mood_for_Love"
+ },
+ {
+  "id": 238,
+  "type": "film",
+  "title": "Чунгкингский экспресс",
+  "original": "重慶森林",
+  "year": 1994,
+  "country": "Гонконг",
+  "duration": 102,
+  "genres": [
+   "lo",
+   "co"
+  ],
+  "description": "Два полицейских после расставаний в Гонконге: один ест просроченные ананасы, другой разговаривает с мылом. Неон и California Dreamin'.",
+  "wiki": "https://en.wikipedia.org/wiki/Chungking_Express"
+ },
+ {
+  "id": 239,
+  "type": "film",
+  "title": "Двойная рокировка",
+  "original": "無間道",
+  "year": 2002,
+  "country": "Гонконг",
+  "duration": 97,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "Полицейский внедрён в триаду, а человек триады внедрён в полицию. Оба ищут крысу, то есть друг друга. Оригинал «Отступников».",
+  "wiki": "https://en.wikipedia.org/wiki/Infernal_Affairs"
+ },
+ {
+  "id": 240,
+  "type": "film",
+  "title": "Убойный футбол",
+  "original": "少林足球",
+  "year": 2001,
+  "country": "Гонконг",
+  "duration": 112,
+  "genres": [
+   "co"
+  ],
+  "description": "Бывший монах-шаолинь собирает братьев в футбольную команду с кунг-фу. Мяч горит, соперники летают.",
+  "wiki": "https://ru.wikipedia.org/wiki/Убойный_футбол"
+ },
+ {
+  "id": 241,
+  "type": "film",
+  "title": "Разборки в стиле кунг-фу",
+  "original": "功夫",
+  "year": 2004,
+  "country": "Китай, Гонконг",
+  "duration": 99,
+  "genres": [
+   "co",
+   "ad"
+  ],
+  "description": "Шанхай 40-х, мелкий жулик хочет вступить в банду топоров и нарывается на трущобы, где живут мастера кунг-фу. Мультяшный боевик вживую.",
+  "wiki": "https://en.wikipedia.org/wiki/Kung_Fu_Hustle"
+ },
+ {
+  "id": 242,
+  "type": "film",
+  "title": "Таксист",
+  "original": "택시 운전사",
+  "year": 2017,
+  "country": "Южная Корея",
+  "duration": 137,
+  "genres": [
+   "dr"
+  ],
+  "description": "1980 год, сеульский таксист за большие деньги везёт немецкого журналиста в Кванджу, не зная, что там творится. Реальная история.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Taxi_Driver"
+ },
+ {
+  "id": 243,
+  "type": "film",
+  "title": "Маленький лес",
+  "original": "리틀 포레스트",
+  "year": 2018,
+  "country": "Южная Корея",
+  "duration": 103,
+  "genres": [
+   "cz",
+   "dr"
+  ],
+  "description": "Девушка бросает Сеул и возвращается в родную деревню, где готовит еду из всего, что вырастила. Четыре сезона, кино как тёплый суп.",
+  "wiki": "https://en.wikipedia.org/wiki/Little_Forest_(film)"
+ },
+ {
+  "id": 244,
+  "type": "film",
+  "title": "Я видел дьявола",
+  "original": "악마를 보았다",
+  "year": 2010,
+  "country": "Южная Корея",
+  "duration": 141,
+  "genres": [
+   "th",
+   "cr",
+   "ho"
+  ],
+  "description": "Агент спецслужбы находит маньяка, убившего его невесту, но не убивает, а отпускает, чтобы мучить снова и снова. Очень жёстко.",
+  "wiki": "https://en.wikipedia.org/wiki/I_Saw_the_Devil"
+ },
+ {
+  "id": 245,
+  "type": "film",
+  "title": "Преследователь",
+  "original": "추격자",
+  "year": 2008,
+  "country": "Южная Корея",
+  "duration": 123,
+  "genres": [
+   "th",
+   "cr"
+  ],
+  "description": "Бывший коп, ставший сутенёром, ищет девушек, которые пропадают, и вдруг понимает, что ловит маньяка. Полиция ему не помогает.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Chaser_(2008_film)"
+ },
+ {
+  "id": 246,
+  "type": "film",
+  "title": "Поезд в Пусан",
+  "original": "부산행",
+  "year": 2016,
+  "country": "Южная Корея",
+  "duration": 118,
+  "genres": [
+   "ho",
+   "ad"
+  ],
+  "description": "Отец везёт дочь к маме на скоростном поезде, и в вагон забегает заражённая девушка. До Пусана ещё ехать и ехать.",
+  "wiki": "https://en.wikipedia.org/wiki/Train_to_Busan"
+ },
+ {
+  "id": 247,
+  "type": "film",
+  "title": "Вопль",
+  "original": "곡성",
+  "year": 2016,
+  "country": "Южная Корея",
+  "duration": 156,
+  "genres": [
+   "ho",
+   "de"
+  ],
+  "description": "В горной деревне люди начинают зверски убивать родных, и неуклюжий полицейский подозревает японца-отшельника. Потом заболевает его дочь.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Wailing_(2016_film)"
+ },
+ {
+  "id": 248,
+  "type": "film",
+  "title": "Воспоминания об убийстве",
+  "original": "살인의 추억",
+  "year": 2003,
+  "country": "Южная Корея",
+  "duration": 132,
+  "genres": [
+   "de",
+   "cr"
+  ],
+  "description": "Корея 1986 года, провинциальные полицейские ищут первого в стране маньяка, а у них из методов только кулаки и интуиция. Пон Чжун Хо до «Паразитов».",
+  "wiki": "https://en.wikipedia.org/wiki/Memories_of_Murder"
+ },
+ {
+  "id": 249,
+  "type": "film",
+  "title": "Мать",
+  "original": "마더",
+  "year": 2009,
+  "country": "Южная Корея",
+  "duration": 128,
+  "genres": [
+   "de",
+   "th"
+  ],
+  "description": "Сына-простачка обвиняют в убийстве школьницы, и его мать сама начинает расследование. Она пойдёт до конца.",
+  "wiki": "https://en.wikipedia.org/wiki/Mother_(2009_film)"
+ },
+ {
+  "id": 250,
+  "type": "film",
+  "title": "Служанка",
+  "original": "아가씨",
+  "year": 2016,
+  "country": "Южная Корея",
+  "duration": 145,
+  "genres": [
+   "th",
+   "lo"
+  ],
+  "description": "Корея 30-х, мошенник подсылает воровку служанкой к богатой японской наследнице, чтобы жениться на ней. План хороший, только чувства мешают.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Handmaiden"
+ },
+ {
+  "id": 251,
+  "type": "film",
+  "title": "Пылающий",
+  "original": "버닝",
+  "year": 2018,
+  "country": "Южная Корея, Япония",
+  "duration": 148,
+  "genres": [
+   "mb",
+   "dr"
+  ],
+  "description": "Начинающий писатель встречает знакомую детства, а она возвращается из Африки с загадочным богачом. Тот признаётся, что у него странное хобби.",
+  "wiki": "https://en.wikipedia.org/wiki/Burning_(2018_film)"
+ },
+ {
+  "id": 252,
+  "type": "film",
+  "title": "История двух сестёр",
+  "original": "장화, 홍련",
+  "year": 2003,
+  "country": "Южная Корея",
+  "duration": 110,
+  "genres": [
+   "ho",
+   "mb"
+  ],
+  "description": "Две сестры возвращаются домой из больницы, к отцу и мачехе. В доме что-то не так.",
+  "wiki": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Sisters"
+ },
+ {
+  "id": 253,
+  "type": "film",
+  "title": "Человек из ниоткуда",
+  "original": "아저씨",
+  "year": 2010,
+  "country": "Южная Корея",
+  "duration": 119,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "Тихий хозяин ломбарда дружит только с соседской девочкой, и её похищают бандиты. Они не знали, кем он был раньше.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Man_from_Nowhere_(2010_film)"
+ },
+ {
+  "id": 254,
+  "type": "film",
+  "title": "Решение уйти",
+  "original": "헤어질 결심",
+  "year": 2022,
+  "country": "Южная Корея",
+  "duration": 138,
+  "genres": [
+   "de",
+   "lo"
+  ],
+  "description": "Детектив, страдающий бессонницей, расследует падение мужчины со скалы и влюбляется в его вдову. Она главная подозреваемая.",
+  "wiki": "https://en.wikipedia.org/wiki/Decision_to_Leave"
+ },
+ {
+  "id": 255,
+  "type": "film",
+  "title": "Вторжение динозавра",
+  "original": "괴물",
+  "year": 2006,
+  "country": "Южная Корея",
+  "duration": 119,
+  "genres": [
+   "ho",
+   "sf",
+   "co"
+  ],
+  "description": "Из реки Хан вылезает мутант и утаскивает девочку, а её нелепая семья решает спасать сама. Пон Чжун Хо умеет смешивать жанры.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Host_(2006_film)"
+ },
+ {
+  "id": 256,
+  "type": "film",
+  "title": "Магазинные воришки",
+  "original": "万引き家族",
+  "year": 2018,
+  "country": "Япония",
+  "duration": 121,
+  "genres": [
+   "dr"
+  ],
+  "description": "Семья, которая живёт мелкими кражами, подбирает на улице замёрзшую девочку. Они ей больше семья, чем настоящая.",
+  "wiki": "https://en.wikipedia.org/wiki/Shoplifters_(film)"
+ },
+ {
+  "id": 257,
+  "type": "film",
+  "title": "Каков отец, таков и сын",
+  "original": "そして父になる",
+  "year": 2013,
+  "country": "Япония",
+  "duration": 120,
+  "genres": [
+   "dr"
+  ],
+  "description": "Успешный архитектор узнаёт, что его шестилетнего сына перепутали в роддоме. Родная кровь или шесть лет вместе?",
+  "wiki": "https://en.wikipedia.org/wiki/Like_Father,_Like_Son_(2013_film)"
+ },
+ {
+  "id": 258,
+  "type": "film",
+  "title": "Ушедшие",
+  "original": "おくりびと",
+  "year": 2008,
+  "country": "Япония",
+  "duration": 131,
+  "genres": [
+   "dr",
+   "cz"
+  ],
+  "description": "Виолончелист теряет работу, возвращается в родной город и случайно устраивается готовить покойников в последний путь. Неожиданно светлое кино.",
+  "wiki": "https://en.wikipedia.org/wiki/Departures_(2008_film)"
+ },
+ {
+  "id": 259,
+  "type": "film",
+  "title": "Одуванчик",
+  "original": "タンポポ",
+  "year": 1985,
+  "country": "Япония",
+  "duration": 114,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Дальнобойщик помогает вдове сделать её лапшичную лучшей в городе. Это рамэн-вестерн, и смотреть голодным опасно.",
+  "wiki": "https://en.wikipedia.org/wiki/Tampopo"
+ },
+ {
+  "id": 260,
+  "type": "film",
+  "title": "Сядь за руль моей машины",
+  "original": "ドライブ・マイ・カー",
+  "year": 2021,
+  "country": "Япония",
+  "duration": 179,
+  "genres": [
+   "dr"
+  ],
+  "description": "Театральный режиссёр после смерти жены ставит «Дядю Ваню» в Хиросиме, а возит его молчаливая девушка-водитель. Три часа, а не отпускает.",
+  "wiki": "https://en.wikipedia.org/wiki/Drive_My_Car_(film)"
+ },
+ {
+  "id": 261,
+  "type": "film",
+  "title": "Идеальные дни",
+  "original": "Perfect Days",
+  "year": 2023,
+  "country": "Япония, Германия",
+  "duration": 123,
+  "genres": [
+   "dr",
+   "cz"
+  ],
+  "description": "Токийский уборщик общественных туалетов слушает кассеты, фотографирует деревья и читает перед сном. Кажется, он счастлив.",
+  "wiki": "https://en.wikipedia.org/wiki/Perfect_Days"
+ },
+ {
+  "id": 262,
+  "type": "film",
+  "title": "Наша младшая сестрёнка",
+  "original": "海街ｄｉａｒｙ",
+  "year": 2015,
+  "country": "Япония",
+  "duration": 127,
+  "genres": [
+   "cz",
+   "dr"
+  ],
+  "description": "Три сестры в Камакуре приезжают на похороны отца, которого не видели много лет, и забирают к себе младшую сводную сестру. Сливовое вино и спокойствие.",
+  "wiki": "https://en.wikipedia.org/wiki/Our_Little_Sister"
+ },
+ {
+  "id": 263,
+  "type": "film",
+  "title": "Монстр",
+  "original": "怪物",
+  "year": 2023,
+  "country": "Япония",
+  "duration": 127,
+  "genres": [
+   "dr",
+   "mb"
+  ],
+  "description": "Мать уверена, что учитель обижает её сына. Потом та же история рассказывается от лица учителя, а потом мальчика.",
+  "wiki": "https://en.wikipedia.org/wiki/Monster_(2023_Japanese_film)"
+ },
+ {
+  "id": 264,
+  "type": "film",
+  "title": "Признания",
+  "original": "告白",
+  "year": 2010,
+  "country": "Япония",
+  "duration": 102,
+  "genres": [
+   "th"
+  ],
+  "description": "Учительница в последний день перед уходом говорит классу, что её дочь убили двое из них. И что она уже приняла меры.",
+  "wiki": "https://en.wikipedia.org/wiki/Confessions_(2010_film)"
+ },
+ {
+  "id": 265,
+  "type": "film",
+  "title": "Звонок",
+  "original": "リング",
+  "year": 1998,
+  "country": "Япония",
+  "duration": 95,
+  "genres": [
+   "ho",
+   "de"
+  ],
+  "description": "Журналистка расследует слухи о кассете, после которой через семь дней звонит телефон и человек умирает. Она её посмотрела.",
+  "wiki": "https://en.wikipedia.org/wiki/Ring_(film)"
+ },
+ {
+  "id": 266,
+  "type": "film",
+  "title": "Ланчбокс",
+  "original": "द लंच बॉक्स",
+  "year": 2013,
+  "country": "Индия, Франция",
+  "duration": 105,
+  "genres": [
+   "lo",
+   "dr"
+  ],
+  "description": "В Мумбаи служба доставки обедов ошибается, и одинокий вдовец получает судки, которые жена готовила мужу. Они начинают писать друг другу записки.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Lunchbox"
+ },
+ {
+  "id": 267,
+  "type": "film",
+  "title": "Стреляйте в пианиста",
+  "original": "अंधाधुन",
+  "year": 2018,
+  "country": "Индия",
+  "duration": 139,
+  "genres": [
+   "th",
+   "co"
+  ],
+  "description": "Пианист притворяется слепым ради вдохновения и случайно «не видит» убийство. Индийский триллер, который не даёт расслабиться.",
+  "wiki": "https://en.wikipedia.org/wiki/Andhadhun"
+ },
+ {
+  "id": 268,
+  "type": "film",
+  "title": "Робинзон на Луне",
+  "original": "김 씨 표류기",
+  "year": 2009,
+  "country": "Южная Корея",
+  "duration": 111,
+  "genres": [
+   "co",
+   "lo",
+   "cz"
+  ],
+  "description": "Неудачник прыгает с моста в Сеуле, но выживает на маленьком островке посреди реки. Девушка-затворница видит его в телескоп.",
+  "wiki": "https://en.wikipedia.org/wiki/Castaway_on_the_Moon"
+ },
+ {
+  "id": 269,
+  "type": "film",
+  "title": "Зомби одним планом!",
+  "original": "カメラを止めるな!",
+  "year": 2017,
+  "country": "Япония",
+  "duration": 96,
+  "genres": [
+   "co",
+   "ho"
+  ],
+  "description": "Группа снимает дешёвый зомби-фильм на заброшенном заводе, и тут появляются настоящие зомби. Первые полчаса выглядят странно, держитесь.",
+  "wiki": "https://en.wikipedia.org/wiki/One_Cut_of_the_Dead"
+ },
+ {
+  "id": 270,
+  "type": "film",
+  "title": "Охота",
+  "original": "Jagten",
+  "year": 2012,
+  "country": "Дания, Швеция",
+  "duration": 111,
+  "genres": [
+   "dr"
+  ],
+  "description": "Воспитателя детсада в маленьком датском городке ложно обвиняют, и весь город отворачивается. Мадс Миккельсен рвёт душу.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Hunt_(2012_film)"
+ },
+ {
+  "id": 271,
+  "type": "film",
+  "title": "Ещё по одной",
+  "original": "Druk",
+  "year": 2020,
+  "country": "Дания, Швеция",
+  "duration": 117,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Четыре школьных учителя проверяют теорию, что людям не хватает 0,05 промилле в крови. Начинали ради науки.",
+  "wiki": "https://en.wikipedia.org/wiki/Another_Round"
+ },
+ {
+  "id": 272,
+  "type": "film",
+  "title": "Торжество",
+  "original": "Festen",
+  "year": 1998,
+  "country": "Дания, Швеция",
+  "duration": 101,
+  "genres": [
+   "dr"
+  ],
+  "description": "На юбилее отца в загородном отеле старший сын встаёт с тостом и рассказывает то, что все молчали. Снято на ручную камеру.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Celebration"
+ },
+ {
+  "id": 273,
+  "type": "film",
+  "title": "Адамовы яблоки",
+  "original": "Adams æbler",
+  "year": 2005,
+  "country": "Германия, Дания",
+  "duration": 94,
+  "genres": [
+   "co"
+  ],
+  "description": "Неонацист попадает на исправление к пастору, который ничего плохого в упор не видит. Задача: вырастить яблочный пирог.",
+  "wiki": "https://en.wikipedia.org/wiki/Adam's_Apples"
+ },
+ {
+  "id": 274,
+  "type": "film",
+  "title": "Квадрат",
+  "original": "The Square",
+  "year": 2017,
+  "country": "Швеция, Германия",
+  "duration": 152,
+  "genres": [
+   "co"
+  ],
+  "description": "Куратор музея современного искусства в Стокгольме готовит инсталляцию про доверие, а у него крадут телефон. Его месть идёт не по плану.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Square_(2017_film)"
+ },
+ {
+  "id": 275,
+  "type": "film",
+  "title": "Агнец",
+  "original": "Lamb",
+  "year": 2021,
+  "country": "Исландия, Швеция",
+  "duration": 106,
+  "genres": [
+   "ho",
+   "mb"
+  ],
+  "description": "Бездетная пара на исландской ферме находит у овцы новорождённого, которого решает растить как дочь. Есть один нюанс.",
+  "wiki": "https://en.wikipedia.org/wiki/Lamb_(2021_film)"
+ },
+ {
+  "id": 276,
+  "type": "film",
+  "title": "Кин-дза-дза!",
+  "original": "Кин-дза-дза!",
+  "year": 1986,
+  "country": "СССР",
+  "duration": 127,
+  "genres": [
+   "co",
+   "sf"
+  ],
+  "description": "Прораб и студент-скрипач нажимают кнопку на странном приборе и оказываются в пустыне на планете Плюк. Там все говорят «ку», а спички на вес золота.",
+  "wiki": "https://en.wikipedia.org/wiki/Kin-dza-dza!"
+ },
+ {
+  "id": 277,
+  "type": "film",
+  "title": "Курьер",
+  "original": "Курьер",
+  "year": 1986,
+  "country": "СССР",
+  "duration": 88,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Вчерашний школьник устраивается курьером в журнал и влюбляется в дочку профессора. Ироничный, свободный и очень живой фильм про поколение 80-х.",
+  "wiki": "https://en.wikipedia.org/wiki/Courier_(film)"
+ },
+ {
+  "id": 278,
+  "type": "film",
+  "title": "Осенний марафон",
+  "original": "Осенний марафон",
+  "year": 1979,
+  "country": "СССР",
+  "duration": 89,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Переводчик из Ленинграда разрывается между женой, любовницей и датским профессором, который тащит его на пробежки. Ни одному не может сказать нет.",
+  "wiki": "https://en.wikipedia.org/wiki/Autumn_Marathon"
+ },
+ {
+  "id": 279,
+  "type": "film",
+  "title": "Обыкновенное чудо",
+  "original": "Обыкновенное чудо",
+  "year": 1978,
+  "country": "СССР",
+  "duration": 138,
+  "genres": [
+   "lo",
+   "cz"
+  ],
+  "description": "Волшебник превращает медведя в юношу, и если его поцелует принцесса, он снова станет медведем. А принцесса уже едет.",
+  "wiki": "https://en.wikipedia.org/wiki/An_Ordinary_Miracle_(1978_film)"
+ },
+ {
+  "id": 280,
+  "type": "film",
+  "title": "Сталкер",
+  "original": "Сталкер",
+  "year": 1979,
+  "country": "СССР",
+  "duration": 163,
+  "genres": [
+   "sf",
+   "mb",
+   "dr"
+  ],
+  "description": "Проводник ведёт писателя и учёного в Зону, где есть комната, исполняющая самое заветное желание. Тарковский, медленно и гипнотически.",
+  "wiki": "https://en.wikipedia.org/wiki/Stalker_(1979_film)"
+ },
+ {
+  "id": 281,
+  "type": "film",
+  "title": "Солярис",
+  "original": "Солярис",
+  "year": 1972,
+  "country": "СССР",
+  "duration": 160,
+  "genres": [
+   "sf",
+   "mb",
+   "dr"
+  ],
+  "description": "Психолог прилетает на станцию над планетой-океаном, где экипаж ведёт себя странно. Ночью к нему приходит жена, которая умерла много лет назад.",
+  "wiki": "https://en.wikipedia.org/wiki/Solaris_(1972_film)"
+ },
+ {
+  "id": 282,
+  "type": "film",
+  "title": "Как я провёл этим летом",
+  "original": "Как я провёл этим летом",
+  "year": 2010,
+  "country": "Россия",
+  "duration": 124,
+  "genres": [
+   "th",
+   "dr"
+  ],
+  "description": "Полярная станция на Чукотке, двое: старый метеоролог и студент-практикант. Студент принимает по радио новость и боится её передать.",
+  "wiki": "https://en.wikipedia.org/wiki/How_I_Ended_This_Summer"
+ },
+ {
+  "id": 283,
+  "type": "film",
+  "title": "Возвращение",
+  "original": "Возвращение",
+  "year": 2003,
+  "country": "Россия",
+  "duration": 106,
+  "genres": [
+   "dr"
+  ],
+  "description": "Двое братьев, которые знают отца только по фотографии, через двенадцать лет видят его спящим дома. Он везёт их на остров.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Return_(2003_film)"
+ },
+ {
+  "id": 284,
+  "type": "film",
+  "title": "Географ глобус пропил",
+  "original": "Географ глобус пропил",
+  "year": 2013,
+  "country": "Россия",
+  "duration": 124,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Биолог без работы идёт преподавать географию в обычную пермскую школу и везёт класс в поход на реку. Хабенский пьёт и обаятелен.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Geographer_Drank_His_Globe_Away"
+ },
+ {
+  "id": 285,
+  "type": "film",
+  "title": "Дурак",
+  "original": "Дурак",
+  "year": 2014,
+  "country": "Россия",
+  "duration": 116,
+  "genres": [
+   "dr"
+  ],
+  "description": "Сантехник в провинциальном городке видит, что общежитие на восемьсот жильцов вот-вот рухнет, и пытается до утра всех спасти. Чиновникам не до этого.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Fool_(2014_film)"
+ },
+ {
+  "id": 286,
+  "type": "film",
+  "title": "Жмурки",
+  "original": "Жмурки",
+  "year": 2005,
+  "country": "Россия",
+  "duration": 105,
+  "genres": [
+   "cr",
+   "co"
+  ],
+  "description": "Девяностые, два туповатых бандита по заданию босса ищут чемодан с героином и оставляют за собой гору трупов. Чёрная комедия Балабанова.",
+  "wiki": "https://en.wikipedia.org/wiki/Dead_Man's_Bluff"
+ },
+ {
+  "id": 287,
+  "type": "film",
+  "title": "Аритмия",
+  "original": "Аритми́я",
+  "year": 2017,
+  "country": "Россия, Финляндия",
+  "duration": 112,
+  "genres": [
+   "dr",
+   "lo"
+  ],
+  "description": "Фельдшер скорой помощи спасает людей и пьёт, а жена-врач предлагает развестись. Самое живое российское кино про любовь за последние годы.",
+  "wiki": "https://en.wikipedia.org/wiki/Arrhythmia_(film)"
+ },
+ {
+  "id": 288,
+  "type": "film",
+  "title": "Собачье сердце",
+  "original": "Собачье сердце",
+  "year": 1988,
+  "country": "СССР",
+  "duration": 131,
+  "genres": [
+   "co",
+   "dr",
+   "sf"
+  ],
+  "description": "Профессор пересаживает дворняге гипофиз и семенники человека, и пёс превращается в гражданина Шарикова. Классика, которая всегда в тему.",
+  "wiki": "https://ru.wikipedia.org/wiki/Собачье_сердце_(фильм,_1988)"
+ },
+ {
+  "id": 289,
+  "type": "film",
+  "title": "Тайна третьей планеты",
+  "original": "Тайна третьей планеты",
+  "year": 1981,
+  "country": "СССР",
+  "duration": 48,
+  "genres": [
+   "an",
+   "sf",
+   "ad"
+  ],
+  "description": "Алиса Селезнёва с папой и капитаном Зелёным летят за редкими животными для зоопарка. А на корабле с ними пираты.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Mystery_of_the_Third_Planet"
+ },
+ {
+  "id": 290,
+  "type": "film",
+  "title": "Остров сокровищ",
+  "original": "Остров сокровищ",
+  "year": 1988,
+  "country": "СССР",
+  "duration": 106,
+  "genres": [
+   "an",
+   "co",
+   "ad"
+  ],
+  "description": "Джим Хокинс, доктор Ливси и пираты идут за кладом Флинта. Безумный мультфильм с песнями, где все бегают и хохочут.",
+  "wiki": "https://en.wikipedia.org/wiki/Treasure_Island_(1988_film)"
+ },
+ {
+  "id": 291,
+  "type": "film",
+  "title": "Письма мёртвого человека",
+  "original": "Письма мёртвого человека",
+  "year": 1986,
+  "country": "СССР",
+  "duration": 87,
+  "genres": [
+   "sf",
+   "dr"
+  ],
+  "description": "Нобелевский лауреат после ядерной катастрофы живёт в подвале музея и пишет письма сыну, который не ответит. Один из самых мрачных советских фильмов.",
+  "wiki": "https://en.wikipedia.org/wiki/Dead_Man's_Letters"
+ },
+ {
+  "id": 292,
+  "type": "film",
+  "title": "Брат",
+  "original": "Брат",
+  "year": 1997,
+  "country": "Россия",
+  "duration": 95,
+  "genres": [
+   "cr",
+   "dr"
+  ],
+  "description": "Данила вернулся из армии, едет к старшему брату в Петербург и начинает на него работать. Наутилус в плеере и Петербург 90-х.",
+  "wiki": "https://en.wikipedia.org/wiki/Brother_(1997_film)"
+ },
+ {
+  "id": 293,
+  "type": "series",
+  "title": "Эпидемия",
+  "original": "Epidemic",
+  "year": 2019,
+  "country": "Россия",
+  "seasons": 2,
+  "genres": [
+   "th",
+   "dr",
+   "sf"
+  ],
+  "description": "Москву накрывает смертельный вирус, и компания из двух бывших семей бежит на машинах в Карелию на остров. Сначала проблема вирус, потом друг друга.",
+  "wiki": "https://ru.wikipedia.org/wiki/Эпидемия_(телесериал)"
+ },
+ {
+  "id": 294,
+  "type": "series",
+  "title": "Пищеблок",
+  "original": "Pisheblok",
+  "year": 2021,
+  "country": "Россия",
+  "seasons": 2,
+  "genres": [
+   "ho",
+   "co"
+  ],
+  "description": "Пионерлагерь, 1980 год, олимпиада, а в лагере, кажется, завелись вампиры. Пионер и вожатый пытаются понять, кто.",
+  "wiki": "https://ru.wikipedia.org/wiki/Пищеблок_(сериал)"
+ },
+ {
+  "id": 295,
+  "type": "series",
+  "title": "Топи",
+  "original": "Topi",
+  "year": 2021,
+  "country": "Россия",
+  "seasons": 1,
+  "genres": [
+   "ho",
+   "mb"
+  ],
+  "description": "Пятеро москвичей по разным причинам едут в глухую северную деревню, а там что-то не так, и выбраться не получается. Сценарий Глуховского.",
+  "wiki": "https://ru.wikipedia.org/wiki/Топи_(сериал)"
+ },
+ {
+  "id": 296,
+  "type": "series",
+  "title": "Фарго",
+  "original": "Fargo",
+  "year": 2014,
+  "country": "США",
+  "seasons": 5,
+  "genres": [
+   "cr",
+   "co",
+   "dr"
+  ],
+  "description": "Каждый сезон новая история в заснеженной Миннесоте: обычные люди, нелепые преступления и злодеи, от которых холодно. Как фильм Коэнов, только больше.",
+  "wiki": "https://en.wikipedia.org/wiki/Fargo_season_1"
+ },
+ {
+  "id": 297,
+  "type": "series",
+  "title": "Разделение",
+  "original": "Severance",
+  "year": 2022,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "mb",
+   "th",
+   "sf"
+  ],
+  "description": "Сотрудникам компании разделяют память: на работе они не знают, кто они дома, и наоборот. Чем они тут вообще занимаются?",
+  "wiki": "https://ru.wikipedia.org/wiki/Разделение_(телесериал,_2022)"
+ },
+ {
+  "id": 298,
+  "type": "series",
+  "title": "Тьма",
+  "original": "Dark hosen",
+  "year": 2017,
+  "country": "Германия",
+  "seasons": 3,
+  "genres": [
+   "sf",
+   "mb"
+  ],
+  "description": "В маленьком немецком городе пропадают дети, и четыре семьи узнают, что всё связано через пещеру и тридцать три года. Заведите блокнот для родословной.",
+  "wiki": "https://ru.wikipedia.org/wiki/Тьма_(телесериал)"
+ },
+ {
+  "id": 299,
+  "type": "series",
+  "title": "Атланта",
+  "original": "Atlanta",
+  "year": 2016,
+  "country": "США",
+  "seasons": 4,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Ёрн бросает учёбу и становится менеджером двоюродного брата, начинающего рэпера. Сюрреалистичная комедия, где возможно всё.",
+  "wiki": "https://en.wikipedia.org/wiki/Atlanta_season_1"
+ },
+ {
+  "id": 300,
+  "type": "series",
+  "title": "Чем мы заняты в тени",
+  "original": "What We Do in the Shadows",
+  "year": 2019,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "co",
+   "ho"
+  ],
+  "description": "Четыре вампира на Стейтен-Айленде уже сотни лет пытаются захватить Новый Свет. Пока в основном захватывают подвал и дискуссии.",
+  "wiki": "https://ru.wikipedia.org/wiki/Чем_мы_заняты_в_тени"
+ },
+ {
+  "id": 301,
+  "type": "series",
+  "title": "Шиттс Крик",
+  "original": "Schitt's Creek",
+  "year": 2015,
+  "country": "Канада",
+  "seasons": 6,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Богатая семья разоряется, и у неё остаётся только городок в глуши, купленный когда-то ради прикола. Теперь они живут там в мотеле.",
+  "wiki": "https://en.wikipedia.org/wiki/Schitt's_Creek_season_1"
+ },
+ {
+  "id": 302,
+  "type": "series",
+  "title": "Тед Лассо",
+  "original": "Ted Lasso",
+  "year": 2020,
+  "country": "США, Великобритания",
+  "seasons": 4,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Тренер по американскому футболу из Канзаса возглавляет английский футбольный клуб, не зная правил соккера. Владелица наняла его, чтобы клуб провалился.",
+  "wiki": "https://ru.wikipedia.org/wiki/Тед_Лассо"
+ },
+ {
+  "id": 303,
+  "type": "series",
+  "title": "Убийства в одном здании",
+  "original": "Only Murders in the Building",
+  "year": 2021,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "co",
+   "de",
+   "cz"
+  ],
+  "description": "Трое соседей по дому, которые любят тру-крайм подкасты, после убийства в доме решают записать свой. Стив Мартин, Мартин Шорт и Селена Гомес.",
+  "wiki": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building_season_1"
+ },
+ {
+  "id": 304,
+  "type": "series",
+  "title": "В лучшем мире",
+  "original": "The Good Place",
+  "year": 2016,
+  "country": "США",
+  "seasons": 4,
+  "genres": [
+   "co",
+   "mb",
+   "cz"
+  ],
+  "description": "Элеанор попала после смерти в рай по ошибке и пытается не спалиться, а заодно стать хорошей. Смешная комедия про философию.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Good_Place_season_1"
+ },
+ {
+  "id": 305,
+  "type": "series",
+  "title": "Медведь",
+  "original": "The Bear",
+  "year": 2022,
+  "country": "США",
+  "seasons": 5,
+  "genres": [
+   "dr",
+   "co"
+  ],
+  "description": "Шеф из лучших ресторанов возвращается в Чикаго спасать семейную забегаловку с сэндвичами после смерти брата. Кухня кричит, ножи летают.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Bear_season_1"
+ },
+ {
+  "id": 306,
+  "type": "series",
+  "title": "Американцы",
+  "original": "The Americans",
+  "year": 2013,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "th",
+   "dr"
+  ],
+  "description": "Обычная семья из пригорода Вашингтона в 80-х, а родители агенты КГБ под прикрытием. А напротив поселился агент ФБР.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Americans_season_1"
+ },
+ {
+  "id": 307,
+  "type": "series",
+  "title": "Твин Пикс",
+  "original": "Twin Peaks",
+  "year": 1990,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "de",
+   "mb"
+  ],
+  "description": "В маленьком городке находят тело школьной королевы Лоры Палмер, и агент ФБР Купер любит кофе и вишнёвый пирог. Линч, очень странно и неповторимо.",
+  "wiki": "https://en.wikipedia.org/wiki/Twin_Peaks_season_1"
+ },
+ {
+  "id": 308,
+  "type": "series",
+  "title": "Острые предметы",
+  "original": "Sharp Objects",
+  "year": 2018,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "th",
+   "de"
+  ],
+  "description": "Журналистка с проблемами возвращается в родной городок в Миссури писать о пропавших девочках. И к матери, от которой когда-то сбежала.",
+  "wiki": "https://ru.wikipedia.org/wiki/Острые_предметы"
+ },
+ {
+  "id": 309,
+  "type": "series",
+  "title": "Мейр из Исттауна",
+  "original": "Mare of Easttown",
+  "year": 2021,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "de",
+   "dr"
+  ],
+  "description": "Уставший детектив в маленьком городке в Пенсильвании расследует убийство юной матери, разгребая свою жизнь. Кейт Уинслет в гениальной роли.",
+  "wiki": "https://ru.wikipedia.org/wiki/Мейр_из_Исттауна"
+ },
+ {
+  "id": 310,
+  "type": "series",
+  "title": "Убийство на пляже",
+  "original": "Broadchurch",
+  "year": 2013,
+  "country": "Великобритания",
+  "seasons": 3,
+  "genres": [
+   "de",
+   "dr"
+  ],
+  "description": "В английском прибрежном городке на пляже находят мёртвого мальчика. Местная полицейская и чужак-детектив расследуют дело, где подозревают всех.",
+  "wiki": "https://ru.wikipedia.org/wiki/Убийство_на_пляже"
+ },
+ {
+  "id": 311,
+  "type": "series",
+  "title": "Мост",
+  "original": "Bron",
+  "year": 2011,
+  "country": "Швеция, Дания",
+  "seasons": 4,
+  "genres": [
+   "de"
+  ],
+  "description": "На мосту между Данией и Швецией находят тело ровно на границе, и расследовать приходится вместе. Шведская детективша без социальных навыков.",
+  "wiki": "https://en.wikipedia.org/wiki/The_Bridge_(2011_TV_series)"
+ },
+ {
+  "id": 312,
+  "type": "series",
+  "title": "Вавилон-Берлин",
+  "original": "Babylon Berlin",
+  "year": 2017,
+  "country": "Германия",
+  "seasons": 5,
+  "genres": [
+   "de",
+   "cr"
+  ],
+  "description": "Берлин 1929 года, кокаин, кабаре и политика. Инспектор из Кёльна ищет плёнку, а ему помогает девушка, которая ночью танцует.",
+  "wiki": "https://ru.wikipedia.org/wiki/Вавилон-Берлин"
+ },
+ {
+  "id": 313,
+  "type": "series",
+  "title": "Люпен",
+  "original": "Lupin",
+  "year": 2021,
+  "country": "Франция",
+  "seasons": 4,
+  "genres": [
+   "cr",
+   "ad"
+  ],
+  "description": "Иммигрант из Сенегала мстит семье, которая подставила его отца, используя приёмы любимого героя книг Арсена Люпена. Начинает с кражи ожерелья из Лувра.",
+  "wiki": "https://ru.wikipedia.org/wiki/Люпен_(телесериал,_2021)"
+ },
+ {
+  "id": 314,
+  "type": "series",
+  "title": "Аварийная посадка любви",
+  "original": "사랑의 불시착",
+  "year": 2019,
+  "country": "Южная Корея",
+  "seasons": 1,
+  "genres": [
+   "lo",
+   "co"
+  ],
+  "description": "Наследница южнокорейской корпорации на параплане залетает в КНДР и падает к капитану армии. Он её прячет.",
+  "wiki": "https://en.wikipedia.org/wiki/Crash_Landing_on_You"
+ },
+ {
+  "id": 315,
+  "type": "series",
+  "title": "Сёгун",
+  "original": "Shōgun",
+  "year": 2024,
+  "country": "США, Канада",
+  "seasons": 1,
+  "genres": [
+   "ad",
+   "dr"
+  ],
+  "description": "1600 год, английский штурман терпит крушение у берегов Японии и становится пешкой в игре могущественного князя. Красиво и жестоко.",
+  "wiki": "https://ru.wikipedia.org/wiki/Сёгун_(телесериал,_2024)"
+ },
+ {
+  "id": 316,
+  "type": "series",
+  "title": "Аркейн",
+  "original": "Arcane",
+  "year": 2021,
+  "country": "США, Франция",
+  "seasons": 2,
+  "genres": [
+   "an",
+   "sf",
+   "ad"
+  ],
+  "description": "Две сестры из подземного города и блестящий город над ними разделены враждой и магическими технологиями. Рисовка, от которой захватывает дух.",
+  "wiki": "https://ru.wikipedia.org/wiki/Аркейн_(мультсериал)"
+ },
+ {
+  "id": 317,
+  "type": "series",
+  "title": "Конь БоДжек",
+  "original": "BoJack Horseman",
+  "year": 2014,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "an",
+   "co",
+   "dr"
+  ],
+  "description": "Бывшая звезда ситкома 90-х, конь, пьёт в Голливуде и пытается вернуть славу. Смешно, а потом очень грустно.",
+  "wiki": "https://en.wikipedia.org/wiki/BoJack_Horseman_season_1"
+ },
+ {
+  "id": 318,
+  "type": "series",
+  "title": "По ту сторону изгороди",
+  "original": "Over the Garden Wall",
+  "year": 2014,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "an",
+   "cz",
+   "ad"
+  ],
+  "description": "Два брата заблудились в странном осеннем лесу и ищут дорогу домой. Десять коротких серий, идеально в ноябрьский вечер.",
+  "wiki": "https://ru.wikipedia.org/wiki/По_ту_сторону_изгороди"
+ },
+ {
+  "id": 319,
+  "type": "series",
+  "title": "Гравити Фолз",
+  "original": "Gravity Falls",
+  "year": 2012,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "an",
+   "ad",
+   "cz"
+  ],
+  "description": "Близнецы проводят лето у двоюродного деда в городке, где полно тайн, монстров и шифров. Для взрослых тоже, честно.",
+  "wiki": "https://en.wikipedia.org/wiki/Gravity_Falls_season_1"
+ },
+ {
+  "id": 320,
+  "type": "series",
+  "title": "Первобытный",
+  "original": "Primal",
+  "year": 2019,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Пещерный человек и тираннозавриха, потерявшие свои семьи, вместе выживают в доисторическом мире. Без слов, жестоко и красиво.",
+  "wiki": "https://ru.wikipedia.org/wiki/Первобытный"
+ },
+ {
+  "id": 321,
+  "type": "series",
+  "title": "Голубоглазый самурай",
+  "original": "Blue Eye Samurai",
+  "year": 2023,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "an",
+   "ad"
+  ],
+  "description": "Япония XVII века, мечница смешанной крови мстит четырём белым мужчинам, один из которых её отец. Как ожившие гравюры.",
+  "wiki": "https://ru.wikipedia.org/wiki/Голубоглазый_самурай"
+ },
+ {
+  "id": 322,
+  "type": "series",
+  "title": "Ковбой Бибоп",
+  "original": "カウボーイビバップ",
+  "year": 1998,
+  "country": "Япония",
+  "seasons": 1,
+  "genres": [
+   "an",
+   "sf"
+  ],
+  "description": "2071 год, охотники за головами на корабле Бибоп ловят преступников по Солнечной системе. Джаз, нуар и очень умный корги.",
+  "wiki": "https://ru.wikipedia.org/wiki/Ковбой_Бибоп"
+ },
+ {
+  "id": 323,
+  "type": "series",
+  "title": "Станция одиннадцать",
+  "original": "Station Eleven",
+  "year": 2021,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "sf",
+   "dr"
+  ],
+  "description": "После пандемии гриппа мир рухнул, а через двадцать лет бродячая труппа играет Шекспира в американских городках. Неожиданно светлый сериал про конец света.",
+  "wiki": "https://ru.wikipedia.org/wiki/Станция_одиннадцать_(сериал)"
+ },
+ {
+  "id": 324,
+  "type": "series",
+  "title": "Разрабы",
+  "original": "Devs",
+  "year": 2020,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "Программистка ищет правду о смерти парня, который работал в секретном отделе технологической компании. Там что-то делают с квантовым компьютером.",
+  "wiki": "https://ru.wikipedia.org/wiki/Разрабы"
+ },
+ {
+  "id": 325,
+  "type": "series",
+  "title": "ОА",
+  "original": "The OA",
+  "year": 2016,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "mb",
+   "sf"
+  ],
+  "description": "Слепая девушка через семь лет отсутствия возвращается домой зрячей и начинает рассказывать пятерым незнакомцам, где была. Звучит безумно.",
+  "wiki": "https://en.wikipedia.org/wiki/The_OA"
+ },
+ {
+  "id": 326,
+  "type": "series",
+  "title": "Маньяк",
+  "original": "Maniac",
+  "year": 2018,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "mb",
+   "co"
+  ],
+  "description": "Двое незнакомцев с проблемами участвуют в испытаниях таблеток, которые обещают решить всё. Эмма Стоун и Джона Хилл гуляют по мирам в голове.",
+  "wiki": "https://ru.wikipedia.org/wiki/Маньяк_(телесериал)"
+ },
+ {
+  "id": 327,
+  "type": "series",
+  "title": "Укрытие",
+  "original": "Silo",
+  "year": 2023,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "sf",
+   "th",
+   "mb"
+  ],
+  "description": "Остатки человечества живут в огромной подземной шахте, а наружу выходить нельзя. Инженерка из нижних уровней начинает задавать неудобные вопросы.",
+  "wiki": "https://ru.wikipedia.org/wiki/Укрытие_(сериал)"
+ },
+ {
+  "id": 328,
+  "type": "series",
+  "title": "Призраки дома на холме",
+  "original": "The Haunting of Hill House",
+  "year": 2018,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "ho",
+   "dr"
+  ],
+  "description": "Семья выросла в старом особняке, где случилось что-то страшное, и вот через много лет это прошлое возвращается. Ужасы, после которых плачешь.",
+  "wiki": "https://ru.wikipedia.org/wiki/Призрак_дома_на_холме_(телесериал)"
+ },
+ {
+  "id": 329,
+  "type": "series",
+  "title": "Полуночная месса",
+  "original": "Midnight Mass",
+  "year": 2021,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "ho"
+  ],
+  "description": "На маленький рыбацкий остров приезжает молодой харизматичный священник, и начинают случаться чудеса. Сначала прекрасные.",
+  "wiki": "https://ru.wikipedia.org/wiki/Полуночная_месса_(телесериал)"
+ },
+ {
+  "id": 330,
+  "type": "series",
+  "title": "Шершни",
+  "original": "Yellowjackets",
+  "year": 2021,
+  "country": "США",
+  "seasons": 4,
+  "genres": [
+   "ho",
+   "th"
+  ],
+  "description": "Женская футбольная команда в 1996 году потерпела крушение в лесах Канады. Через 25 лет выжившие делают вид, что ничего не было.",
+  "wiki": "https://en.wikipedia.org/wiki/Yellowjackets_season_1"
+ },
+ {
+  "id": 331,
+  "type": "series",
+  "title": "Медленные лошади",
+  "original": "Slow Horses",
+  "year": 2022,
+  "country": "Великобритания, США",
+  "seasons": 6,
+  "genres": [
+   "th",
+   "co"
+  ],
+  "description": "Агентов МИ-5, которые облажались, ссылают в захудалый офис, а главный там отвратительный и гениальный Гэри Олдмен. Иногда они берутся за настоящее дело.",
+  "wiki": "https://ru.wikipedia.org/wiki/Медленные_лошади"
+ },
+ {
+  "id": 332,
+  "type": "series",
+  "title": "Девочки Гилмор",
+  "original": "Gilmore Girls",
+  "year": 2000,
+  "country": "США",
+  "seasons": 7,
+  "genres": [
+   "cz",
+   "co",
+   "lo"
+  ],
+  "description": "Молодая мама и её дочь-подросток в городке Старз-Холлоу пьют литры кофе и говорят быстрее всех на свете. Уютнее сериала не бывает.",
+  "wiki": "https://en.wikipedia.org/wiki/Gilmore_Girls_season_1"
+ },
+ {
+  "id": 333,
+  "type": "series",
+  "title": "Парки и зоны отдыха",
+  "original": "Parks and Recreation",
+  "year": 2009,
+  "country": "США",
+  "seasons": 7,
+  "genres": [
+   "co",
+   "cz"
+  ],
+  "description": "Энергичная чиновница отдела парков в маленьком городке хочет построить парк на месте котлована. Её начальник ненавидит правительство.",
+  "wiki": "https://en.wikipedia.org/wiki/Parks_and_Recreation_season_1"
+ },
+ {
+  "id": 334,
+  "type": "series",
+  "title": "Бруклин 9-9",
+  "original": "Brooklyn Nine-Nine",
+  "year": 2013,
+  "country": "США",
+  "seasons": 8,
+  "genres": [
+   "co",
+   "de",
+   "cz"
+  ],
+  "description": "Талантливый детектив-раздолбай и новый очень серьёзный капитан в полицейском участке Бруклина. Ноль серьёзности, максимум хорошего настроения.",
+  "wiki": "https://en.wikipedia.org/wiki/Brooklyn_Nine-Nine_season_1"
+ },
+ {
+  "id": 335,
+  "type": "series",
+  "title": "Сообщество",
+  "original": "Community",
+  "year": 2009,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "co"
+  ],
+  "description": "Адвоката лишили лицензии, он идёт в общественный колледж и создаёт учебную группу, чтобы подкатить к девушке. Группа вышла странная.",
+  "wiki": "https://en.wikipedia.org/wiki/Community_season_1"
+ },
+ {
+  "id": 336,
+  "type": "series",
+  "title": "Терапия",
+  "original": "Shrinking",
+  "year": 2023,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Психотерапевт после смерти жены начинает говорить пациентам всё прямо, нарушая все правила. Харрисон Форд его ворчливый начальник.",
+  "wiki": "https://ru.wikipedia.org/wiki/Терапия_(сериал)"
+ },
+ {
+  "id": 337,
+  "type": "series",
+  "title": "Патинко",
+  "original": "Pachinko",
+  "year": 2022,
+  "country": "Южная Корея",
+  "seasons": 2,
+  "genres": [
+   "dr"
+  ],
+  "description": "История корейской семьи на четыре поколения: деревня под японской оккупацией, Осака и Нью-Йорк 80-х. Красиво и с размахом.",
+  "wiki": "https://ru.wikipedia.org/wiki/Дорога_в_тысячу_ли"
+ },
+ {
+  "id": 338,
+  "type": "series",
+  "title": "Ганнибал",
+  "original": "Hannibal",
+  "year": 2013,
+  "country": "США",
+  "seasons": 3,
+  "genres": [
+   "th",
+   "ho",
+   "cr"
+  ],
+  "description": "Профайлер ФБР, который видит убийства глазами убийц, ходит на сеансы к психиатру Лектеру. Тот очень хорошо готовит.",
+  "wiki": "https://en.wikipedia.org/wiki/Hannibal_season_1"
+ },
+ {
+  "id": 339,
+  "type": "series",
+  "title": "Отмена",
+  "original": "Undone",
+  "year": 2019,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "an",
+   "mb"
+  ],
+  "description": "После аварии девушка начинает видеть погибшего отца, который говорит, что его убили, и она может перемещаться во времени. Рисовано поверх живых актёров.",
+  "wiki": "https://en.wikipedia.org/wiki/Undone_(TV_series)"
+ },
+ {
+  "id": 340,
+  "type": "series",
+  "title": "Рипли",
+  "original": "Ripley",
+  "year": 2024,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "cr",
+   "th"
+  ],
+  "description": "Мелкого жулика Тома Рипли отправляют в Италию вернуть богатого сына. Чёрно-белый, медленный и очень красивый.",
+  "wiki": "https://en.wikipedia.org/wiki/Ripley_(TV_series)"
+ },
+ {
+  "id": 341,
+  "type": "series",
+  "title": "Грызня",
+  "original": "Beef",
+  "year": 2023,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Двое незнакомцев сцепились на парковке, и их маленькая ссора превращается в войну. Никто не готов отпустить.",
+  "wiki": "https://ru.wikipedia.org/wiki/Грызня"
+ },
+ {
+  "id": 342,
+  "type": "series",
+  "title": "Последний человек на Земле",
+  "original": "The Last Man on Earth",
+  "year": 2015,
+  "country": "США",
+  "seasons": 4,
+  "genres": [
+   "co",
+   "sf"
+  ],
+  "description": "После вируса в живых остался, кажется, один Фил, и он скучает в Тусоне, разговаривая с мячами. А потом выясняется, что не один, и становится хуже.",
+  "wiki": "https://ru.wikipedia.org/wiki/Последний_человек_на_Земле_(телесериал)"
+ },
+ {
+  "id": 343,
+  "type": "series",
+  "title": "Мотель Бейтса",
+  "original": "Bates Motel",
+  "year": 2013,
+  "country": "США",
+  "seasons": 5,
+  "genres": [
+   "th",
+   "ho",
+   "dr"
+  ],
+  "description": "Мать с сыном-подростком покупают старый мотель в городке в Орегоне, чтобы начать заново. Сына зовут Норман, и вы знаете, чем это кончится.",
+  "wiki": "https://ru.wikipedia.org/wiki/Мотель_Бейтс"
+ },
+ {
+  "id": 344,
+  "type": "series",
+  "title": "Правосудие",
+  "original": "Justified",
+  "year": 2010,
+  "country": "США",
+  "seasons": 6,
+  "genres": [
+   "cr"
+  ],
+  "description": "Маршала Рэйлана Гивенса, любителя стрелять первым, ссылают домой в Кентукки, где он вырос среди бандитов. Ковбойская шляпа и диалоги по Элмору Леонарду.",
+  "wiki": "https://en.wikipedia.org/wiki/Justified_season_1"
+ },
+ {
+  "id": 345,
+  "type": "series",
+  "title": "Рассказы из Петли",
+  "original": "Tales from the Loop",
+  "year": 2020,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "sf",
+   "mb",
+   "cz"
+  ],
+  "description": "Городок стоит над загадочной машиной, которая делает невозможное возможным, и каждая серия рассказывает историю одного жителя. Тихо и красиво, по мотивам картин Симона Столенхага.",
+  "wiki": "https://ru.wikipedia.org/wiki/Рассказы_из_Петли"
+ },
+ {
+  "id": 346,
+  "type": "series",
+  "title": "Тёмное дитя",
+  "original": "Orphan Black",
+  "year": 2013,
+  "country": "Канада",
+  "seasons": 5,
+  "genres": [
+   "sf",
+   "th"
+  ],
+  "description": "Мошенница видит, как женщина, похожая на неё как две капли воды, бросается под поезд, и забирает её документы. Дальше выясняется, что похожих много.",
+  "wiki": "https://ru.wikipedia.org/wiki/Тёмное_дитя"
+ },
+ {
+  "id": 347,
+  "type": "series",
+  "title": "Хитрости",
+  "original": "Hacks",
+  "year": 2021,
+  "country": "США",
+  "seasons": 5,
+  "genres": [
+   "co",
+   "dr"
+  ],
+  "description": "Легендарная комедиантка из Лас-Вегаса, которой нужны новые шутки, и молодая сценаристка, которую затравили в интернете. Они друг друга не выносят, но работать придётся.",
+  "wiki": "https://en.wikipedia.org/wiki/Hacks_season_1"
+ },
+ {
+  "id": 348,
+  "type": "series",
+  "title": "Внешние сферы",
+  "original": "Outer Range",
+  "year": 2022,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "sf",
+   "mb"
+  ],
+  "description": "Владелец ранчо в Вайоминге находит на своём пастбище бездонную чёрную дыру. Тем временем на его земле появляется странная туристка.",
+  "wiki": "https://ru.wikipedia.org/wiki/Внешние_сферы"
+ },
+ {
+  "id": 349,
+  "type": "series",
+  "title": "Призраки усадьбы Блай",
+  "original": "The Haunting of Bly Manor",
+  "year": 2020,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "ho",
+   "lo",
+   "dr"
+  ],
+  "description": "1987 год, молодая американка нанимается гувернанткой к двум детям-сиротам в старинное английское поместье. Дети милые, но иногда говорят чужими словами.",
+  "wiki": "https://ru.wikipedia.org/wiki/Призраки_усадьбы_Блай"
+ },
+ {
+  "id": 350,
+  "type": "series",
+  "title": "Уборщица",
+  "original": "Maid",
+  "year": 2021,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "dr"
+  ],
+  "description": "Молодая мама ночью уходит от мужа с двухлетней дочкой и без денег, и единственная работа, которую она находит, это уборка чужих домов. Смотрится на одном дыхании.",
+  "wiki": "https://en.wikipedia.org/wiki/Maid_(miniseries)"
+ },
+ {
+  "id": 351,
+  "type": "series",
+  "title": "Заговор сестёр Гарви",
+  "original": "Bad Sisters",
+  "year": 2022,
+  "country": "Ирландия, Великобритания",
+  "seasons": 2,
+  "genres": [
+   "co",
+   "th",
+   "de"
+  ],
+  "description": "Муж одной из пяти сестёр из Дублина умер, и страховщики уверены, что сёстры к этому причастны. А сёстры его правда терпеть не могли.",
+  "wiki": "https://ru.wikipedia.org/wiki/Заговор_сестёр_Гарви"
+ },
+ {
+  "id": 352,
+  "type": "series",
+  "title": "Покерфейс",
+  "original": "Poker Face",
+  "year": 2023,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "de",
+   "co"
+  ],
+  "description": "Чарли всегда видит, когда человек врёт, и колесит по Америке на старом «Плимуте», попутно раскрывая убийства. Каждая серия как отдельный детектив, убийцу видно сразу.",
+  "wiki": "https://ru.wikipedia.org/wiki/Покерфейс_(сериал)"
+ },
+ {
+  "id": 353,
+  "type": "series",
+  "title": "11.22.63",
+  "original": "11.22.63",
+  "year": 2016,
+  "country": "США",
+  "seasons": 1,
+  "genres": [
+   "sf",
+   "ad",
+   "dr"
+  ],
+  "description": "Учитель находит в кладовке закусочной проход в 1960 год и решает предотвратить убийство Кеннеди. Прошлое очень не хочет меняться.",
+  "wiki": "https://ru.wikipedia.org/wiki/11.22.63"
+ },
+ {
+  "id": 354,
+  "type": "series",
+  "title": "Фоллаут",
+  "original": "Fallout",
+  "year": 2024,
+  "country": "США",
+  "seasons": 2,
+  "genres": [
+   "sf",
+   "ad",
+   "co"
+  ],
+  "description": "Через 200 лет после ядерной войны девушка выходит из уютного убежища на поверхность искать отца. Наверху пустошь, мутанты и охотник за головами без носа.",
+  "wiki": "https://ru.wikipedia.org/wiki/Fallout_(телесериал)"
+ }
+]

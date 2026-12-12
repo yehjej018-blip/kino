@@ -1,0 +1,9 @@
+node_modules
+test-results/
+playwright-report/
+pw.local.config.js
+.DS_Store
+tools/cache/
+tools/pcache/
+tools/raw/
+tools/sheet*.png
