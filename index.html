@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Что посмотреть вдвоём: свайпайте фильмы и сериалы, совпадения всплывут сами.">
-  <meta name="theme-color" content="#14161c">
+  <meta name="theme-color" content="#0b0b0c">
   <title>Кино вдвоём</title>
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
@@ -15,117 +15,212 @@
   <meta name="apple-mobile-web-app-title" content="Кино">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-tab="swipe">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.6v12.8a.8.8 0 0 0 1.2.7l10.2-6.4a.8.8 0 0 0 0-1.4L9.2 4.9A.8.8 0 0 0 8 5.6Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-want" viewBox="0 0 24 24"><path d="M6.5 3.8h11a.7.7 0 0 1 .7.7v15.4a.4.4 0 0 1-.65.3L12 16.1l-5.55 4.1a.4.4 0 0 1-.65-.3V4.5a.7.7 0 0 1 .7-.7Z"/></symbol>
+    <symbol id="i-seen" viewBox="0 0 24 24"><path d="M2.6 12S6 5.8 12 5.8 21.4 12 21.4 12 18 18.2 12 18.2 2.6 12 2.6 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-nope" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M5.9 18.1 18.1 5.9"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="18.5" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.6 4.6"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 14.5V3.8M7.8 7.8 12 3.6l4.2 4.2"/><path d="M6.5 11H6a1.5 1.5 0 0 0-1.5 1.5v6A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5v-6A1.5 1.5 0 0 0 18 11h-.5"/></symbol>
+    <symbol id="i-pair" viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.6"/><circle cx="15" cy="12" r="5.6"/></symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4.5v15M3.8 16.3 7 19.5l3.2-3.2M17 19.5v-15M13.8 7.7 17 4.5l3.2 3.2"/></symbol>
+    <symbol id="i-tab-swipe" viewBox="0 0 28 28"><rect x="7.5" y="4" width="13" height="20" rx="3"/><path d="M3.5 8.5v11M24.5 8.5v11"/></symbol>
+    <symbol id="i-tab-pair" viewBox="0 0 28 28"><circle cx="10.5" cy="14" r="6.6"/><circle cx="17.5" cy="14" r="6.6"/></symbol>
+    <symbol id="i-tab-lib" viewBox="0 0 28 28"><rect x="4" y="5" width="8.5" height="8.5" rx="2"/><rect x="15.5" y="5" width="8.5" height="8.5" rx="2"/><rect x="4" y="16.5" width="8.5" height="8.5" rx="2"/><rect x="15.5" y="16.5" width="8.5" height="8.5" rx="2"/></symbol>
+  </svg>
+
   <main class="app">
     <header class="top">
-      <h1 id="title">Кино</h1>
-      <button type="button" class="share-btn" id="open-share" aria-label="Отправить девушке">
-        <svg viewBox="0 0 24 24"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8"/><path d="M5 12.5v5A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-5"/></svg>
-        <span>Отправить девушке</span>
-      </button>
+      <h1 id="title">Кино вдвоём</h1>
+      <button type="button" class="icon-btn" id="open-menu" aria-label="Настройки"><svg><use href="#i-gear"/></svg></button>
     </header>
 
-    <div class="tab" id="tab-swipe" data-tab="swipe">
-      <section class="filters">
+    <!-- Свайп -->
+    <section class="tab" id="tab-swipe" data-tab="swipe">
+      <div class="filters">
         <div class="seg" id="type-seg" role="tablist" aria-label="Что показывать">
           <button type="button" data-type="all" class="on">Всё</button>
           <button type="button" data-type="film">Фильмы</button>
           <button type="button" data-type="series">Сериалы</button>
         </div>
         <div class="chips" id="genre-chips" role="group" aria-label="Жанры"></div>
-      </section>
-
+      </div>
       <p class="partner" id="partner-banner" hidden></p>
 
-      <section class="deck" id="deck" aria-live="polite">
+      <div class="deck" id="deck" aria-live="polite">
         <div class="stack" id="stack"></div>
         <div class="deck-empty" id="deck-empty" hidden>
           <b>Карточки кончились</b>
-          <p class="muted" id="deck-empty-text">В этих жанрах всё пересмотрено. Попробуй другие или сбрось фильтр.</p>
-          <button type="button" class="btn ghost" id="reset-filters">Показать всё</button>
+          <p id="deck-empty-text">В этих жанрах всё пересмотрено. Попробуй другие или сбрось фильтр.</p>
+          <button type="button" class="btn" id="reset-filters">Показать всё</button>
         </div>
-      </section>
+      </div>
 
-      <section class="actions" aria-label="Решение">
-        <button type="button" class="act undo" id="act-undo" aria-label="Вернуть прошлую карточку"><svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
-        <button type="button" class="act nope" id="act-nope" aria-label="Мимо"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        <button type="button" class="act seen" id="act-seen" aria-label="Уже смотрел"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
-        <button type="button" class="act like" id="act-like" aria-label="Хочу"><svg viewBox="0 0 24 24"><path class="f" d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 4 4 7.6 4c2 0 3.4 1.1 4.4 2.6C13 5.1 14.4 4 16.4 4 20 4 22.4 7.6 21.2 11.1 19.5 15.9 12 20.5 12 20.5Z"/></svg></button>
-      </section>
-    </div>
+      <div class="actions" aria-label="Решение">
+        <button type="button" class="act undo" id="act-undo" aria-label="Вернуть прошлую карточку"><svg><use href="#i-undo"/></svg></button>
+        <button type="button" class="act nope" id="act-nope" aria-label="Мимо"><svg><use href="#i-x"/></svg></button>
+        <button type="button" class="act seen" id="act-seen" aria-label="Уже смотрел"><svg><use href="#i-seen"/></svg></button>
+        <button type="button" class="act like" id="act-like" aria-label="Хочу посмотреть"><svg><use href="#i-want"/></svg></button>
+      </div>
+    </section>
 
-    <div class="tab" id="tab-matches" data-tab="matches" hidden>
-      <div class="list-head"><h2>Совпадения</h2><b class="count" id="matches-count">0</b></div>
-      <p class="muted lead" id="matches-lead"></p>
+    <!-- Совпадения -->
+    <section class="tab" id="tab-matches" data-tab="matches" hidden>
+      <p class="lead" id="matches-lead"></p>
+      <button type="button" class="btn ghost random" id="pick-random" hidden><svg><use href="#i-dice"/></svg>Что включить сегодня?</button>
       <div class="grid" id="matches-grid"></div>
-    </div>
+      <button type="button" class="invite" id="open-share">
+        <span class="invite-ic"><svg><use href="#i-pair"/></svg></span>
+        <span class="invite-tx"><b id="invite-title">Позвать в пару</b><small id="invite-sub">Отправь ссылку со своими «Хочу посмотреть». Когда вторая половинка посвайпает, общее появится здесь у вас обоих.</small></span>
+        <svg class="chev"><use href="#i-chev"/></svg>
+      </button>
+    </section>
 
-    <div class="tab" id="tab-likes" data-tab="likes" hidden>
-      <div class="list-head"><h2>Мои лайки</h2><b class="count" id="likes-count">0</b></div>
-      <p class="muted lead" id="likes-lead"></p>
-      <div class="grid" id="likes-grid"></div>
-      <button type="button" class="btn ghost wide" id="share-from-likes">Отправить лайки девушке</button>
-      <button type="button" class="btn ghost wide danger-text" id="reset-all">Начать заново</button>
-    </div>
+    <!-- Картотека -->
+    <section class="tab" id="tab-library" data-tab="library" hidden>
+      <label class="search">
+        <svg><use href="#i-search"/></svg>
+        <input type="search" id="lib-search" placeholder="Название, год или жанр" autocomplete="off" enterkeyhint="search" aria-label="Поиск">
+        <button type="button" id="lib-search-clear" aria-label="Очистить" hidden><svg><use href="#i-x"/></svg></button>
+      </label>
+      <div class="seg lib-seg" id="lib-seg" role="tablist" aria-label="Списки">
+        <button type="button" data-seg="l" class="on">Хочу <i id="cnt-l">0</i></button>
+        <button type="button" data-seg="s">Смотрел <i id="cnt-s">0</i></button>
+        <button type="button" data-seg="n">Мимо <i id="cnt-n">0</i></button>
+      </div>
+      <div class="lib-bar">
+        <span id="lib-count"></span>
+        <label class="sort"><svg><use href="#i-sort"/></svg><span id="lib-sort-label">Недавние</span>
+          <select id="lib-sort" aria-label="Сортировка">
+            <option value="recent">Недавние</option>
+            <option value="title">По названию</option>
+            <option value="year">По году</option>
+            <option value="rating">По моей оценке</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid" id="lib-grid"></div>
+      <p class="lead empty" id="lib-empty" hidden></p>
+      <div id="lib-catalog" hidden>
+        <h2 class="sub-h">В каталоге</h2>
+        <div class="grid" id="lib-catalog-grid"></div>
+      </div>
+      <div id="lib-collections"></div>
+    </section>
   </main>
 
-  <!-- Совпало! -->
-  <div class="match" id="match" hidden>
-    <div class="match-glow"></div>
-    <div class="match-body">
-      <p class="match-kicker" id="match-kicker">Вам обоим хочется</p>
-      <h2 class="match-title">Совпало!</h2>
-      <div class="match-posters" id="match-posters"></div>
-      <p class="match-name" id="match-name"></p>
-      <div class="match-row">
-        <button type="button" class="btn ghost" id="match-next">Дальше</button>
-        <button type="button" class="btn" id="match-open">К совпадениям</button>
+  <nav class="tabbar" id="tabbar" aria-label="Разделы">
+    <button type="button" data-go="swipe" class="on"><svg><use href="#i-tab-swipe"/></svg><span>Свайп</span></button>
+    <button type="button" data-go="matches"><svg><use href="#i-tab-pair"/></svg><span>Совпадения</span><i class="badge" id="badge" hidden></i></button>
+    <button type="button" data-go="library"><svg><use href="#i-tab-lib"/></svg><span>Картотека</span></button>
+  </nav>
+
+  <!-- Детальный экран -->
+  <div class="sheet-wrap" id="detail" hidden>
+    <div class="sheet-scrim" data-close></div>
+    <div class="sheet tall" role="dialog" aria-modal="true" aria-labelledby="d-title">
+      <div class="sheet-grab"><i></i></div>
+      <div class="sheet-scroll" id="d-scroll">
+        <div class="hero" id="d-hero">
+          <div class="hero-media" id="d-media"></div>
+          <button type="button" class="hero-play" id="d-play"><svg><use href="#i-play"/></svg><span>Трейлер</span></button>
+          <div class="player" id="d-player" hidden></div>
+          <button type="button" class="round hero-back" id="d-back" aria-label="Назад" hidden><svg><use href="#i-back"/></svg></button>
+          <button type="button" class="round hero-close" data-close aria-label="Закрыть"><svg><use href="#i-close"/></svg></button>
+        </div>
+        <div class="d-body">
+          <a class="yt-link" id="d-yt" href="#" target="_blank" rel="noopener" hidden>Не грузится? Открыть на YouTube</a>
+          <h2 id="d-title"></h2>
+          <p class="d-orig" id="d-orig"></p>
+          <p class="d-meta" id="d-meta"></p>
+          <div class="status" id="d-status" role="group" aria-label="Список">
+            <button type="button" data-v="l"><svg><use href="#i-want"/></svg><span>Хочу</span></button>
+            <button type="button" data-v="s"><svg><use href="#i-seen"/></svg><span>Смотрел</span></button>
+            <button type="button" data-v="n"><svg><use href="#i-nope"/></svg><span>Мимо</span></button>
+          </div>
+          <div class="rate" id="d-rate" hidden>
+            <p class="rate-h"><span>Моя оценка</span><b id="d-rate-val"></b></p>
+            <div class="rate-row" id="d-rate-row" role="radiogroup" aria-label="Оценка от 1 до 10"></div>
+          </div>
+          <p class="d-desc" id="d-desc"></p>
+          <div class="d-genres" id="d-genres"></div>
+          <button type="button" class="link-btn" id="d-remove" hidden>Убрать из картотеки</button>
+          <section class="similar" id="d-similar-wrap">
+            <h2 class="sub-h">Похожее</h2>
+            <div class="rail" id="d-similar"></div>
+          </section>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Отправить -->
-  <dialog id="share" class="sheet">
-    <form method="dialog" id="share-form">
-      <h2>Отправить лайки</h2>
-      <p class="muted" id="share-text">Она откроет ссылку, посвайпает, и всё, что вы оба лайкнули, всплывёт само. Ссылку можно отправить и обратно.</p>
-      <label>Как тебя подписать
-        <input type="text" id="share-name" maxlength="20" placeholder="Денис" autocomplete="given-name">
-      </label>
-      <div class="link-box" id="share-link" aria-label="Ссылка"></div>
-      <div class="row">
-        <button type="button" class="btn ghost" id="share-copy">Скопировать</button>
-        <button type="button" class="btn" id="share-send">Поделиться</button>
-      </div>
-      <button class="btn ghost close" value="close" aria-label="Закрыть">Закрыть</button>
-    </form>
-  </dialog>
-
-  <!-- Карточка из списка -->
-  <dialog id="info" class="sheet">
-    <form method="dialog" id="info-form">
-      <div class="info-top">
-        <img id="info-img" alt="">
-        <div>
-          <h2 id="info-title"></h2>
-          <p class="muted" id="info-orig"></p>
-          <p class="meta" id="info-meta"></p>
-          <div class="tags" id="info-tags"></div>
+  <!-- Позвать в пару -->
+  <div class="sheet-wrap" id="share" hidden>
+    <div class="sheet-scrim" data-close></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="share-h">
+      <div class="sheet-grab"><i></i></div>
+      <div class="sheet-pad">
+        <h2 id="share-h">Позвать в пару</h2>
+        <p class="muted" id="share-text"></p>
+        <label class="field">Как тебя подписать
+          <input type="text" id="share-name" maxlength="20" placeholder="Денис" autocomplete="given-name">
+        </label>
+        <div class="link-box" id="share-link" aria-label="Ссылка"></div>
+        <div class="row">
+          <button type="button" class="btn ghost" id="share-copy">Скопировать</button>
+          <button type="button" class="btn" id="share-send"><svg><use href="#i-share"/></svg>Поделиться</button>
         </div>
       </div>
-      <p id="info-desc"></p>
-      <div class="row">
-        <button class="btn ghost danger-text" value="unlike" id="info-unlike">Убрать из лайков</button>
-        <button class="btn" value="close">Ок</button>
-      </div>
-    </form>
-  </dialog>
+    </div>
+  </div>
 
-  <nav class="tabbar" id="tabbar" aria-label="Разделы">
-    <button type="button" data-go="swipe" class="on" aria-label="Свайп"><svg viewBox="0 0 24 24"><rect x="6" y="3.5" width="12" height="17" rx="3"/><path d="M3 7v10M21 7v10"/></svg><span>Свайп</span></button>
-    <button type="button" data-go="matches" aria-label="Совпадения"><svg viewBox="0 0 24 24"><path d="M8.5 18.5S3 15.2 3 10.8C3 8.6 4.6 7 6.6 7c.8 0 1.5.3 1.9.7"/><path d="M15 20.5s-6.5-4-6.5-8.6C8.5 9.5 10.2 8 12.2 8c1.2 0 2.2.6 2.8 1.6.6-1 1.6-1.6 2.8-1.6 2 0 3.7 1.5 3.7 3.9 0 4.6-6.5 8.6-6.5 8.6Z" class="f"/></svg><span>Совпадения</span><i class="badge" id="badge" hidden></i></button>
-    <button type="button" data-go="likes" aria-label="Мои лайки"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-8.8-9.2C2.2 7.4 4.5 4.5 7.6 4.5c1.9 0 3.3 1 4.4 2.5 1.1-1.5 2.5-2.5 4.4-2.5 3.1 0 5.4 2.9 4.4 6.3C19.5 15.4 12 20 12 20Z"/></svg><span>Мои лайки</span></button>
-  </nav>
+  <!-- Настройки -->
+  <div class="sheet-wrap" id="menu" hidden>
+    <div class="sheet-scrim" data-close></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Настройки">
+      <div class="sheet-grab"><i></i></div>
+      <div class="sheet-pad">
+        <div class="menu-step" id="menu-main">
+          <h2>Настройки</h2>
+          <div class="list">
+            <div class="list-row"><span>Каталог</span><span class="muted" id="menu-stat"></span></div>
+            <button type="button" class="list-row danger" id="menu-reset">Сбросить всё</button>
+          </div>
+          <p class="foot muted">Всё хранится только в этом браузере. Трейлеры открываются с YouTube.</p>
+        </div>
+        <div class="menu-step" id="menu-confirm" hidden>
+          <h2>Стереть всё?</h2>
+          <p class="muted">Пропадут списки «Хочу», «Смотрел» и «Мимо», оценки, совпадения и ссылка от второго человека. Отменить это нельзя.</p>
+          <div class="row">
+            <button type="button" class="btn ghost" id="reset-cancel">Отмена</button>
+            <button type="button" class="btn danger" id="reset-ok">Стереть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Совпало! -->
+  <div class="match" id="match" hidden>
+    <div class="match-body">
+      <div class="match-posters" id="match-posters"></div>
+      <h2 class="match-title">Совпало!</h2>
+      <p class="match-sub" id="match-sub">Вам обоим хочется</p>
+      <p class="match-name" id="match-name"></p>
+      <div class="row">
+        <button type="button" class="btn ghost" id="match-next">Дальше</button>
+        <button type="button" class="btn" id="match-open">В совпадения</button>
+      </div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status"></div>
 

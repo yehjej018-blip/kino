@@ -7,3 +7,4 @@ tools/cache/
 tools/pcache/
 tools/raw/
 tools/sheet*.png
+__pycache__/
