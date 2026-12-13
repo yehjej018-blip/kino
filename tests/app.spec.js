@@ -612,7 +612,7 @@ test('PWA: манифест, иконки и service worker новой верс�
   for (const i of m.icons) expect((await request.get('/' + i.src)).status()).toBe(200);
   expect((await request.get('/icons/apple-touch-icon.png')).status()).toBe(200);
   const sw = await (await request.get('/sw.js')).text();
-  expect(sw).toContain("'kino-v3'");
+  expect(sw).toContain("'kino-v4'");
   expect(sw).toContain("'kino-img-v2'");
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())), { timeout: 10000 }).toBe(true);
 });
