@@ -246,7 +246,7 @@
     if (!el || el.hidden) return;
     el.classList.remove('on');
     const sh = $('.sheet', el); sh.style.transition = ''; sh.style.transform = '';
-    if (el.id === 'detail') stopTrailer();
+    if (el.id === 'detail') { stopTrailer(); closeSheet('#where'); }
     clearTimeout(el._t);
     el._t = setTimeout(() => { el.hidden = true; if (!$('.sheet-wrap.on')) document.documentElement.classList.remove('lock'); }, 320);
   }
@@ -353,6 +353,26 @@
     S.genres = [b.dataset.g]; S.type = 'all'; save(); renderFilters(); renderDeck();
     closeSheet('#detail'); go('swipe'); toast('В колоде только: ' + GNAME[b.dataset.g]);
   });
+  // ---------- Где смотреть ----------
+  // Поиск по русскому названию. Год добавляем только Кинопоиску: там поиск понимает «название год»,
+  // а у онлайн-кинотеатров год в запросе только мешает. Иви и START ещё раз декодируют параметр, поэтому «%» экранируем дважды.
+  const enc = (q, twice) => encodeURIComponent(twice ? q.replace(/%/g, '%25') : q);
+  const WHERE = [
+    { id: 'kp', name: 'Кинопоиск', url: (m) => 'https://www.kinopoisk.ru/index.php?kp_query=' + enc(m.title + ' ' + m.year) },
+    { id: 'ivi', name: 'Иви', url: (m) => 'https://www.ivi.ru/search/?ivi_search=' + enc(m.title, true) },
+    { id: 'kion', name: 'Кион', url: (m) => 'https://kion.ru/search?searchValue=' + enc(m.title) },
+    { id: 'okko', name: 'Okko', url: (m) => 'https://okko.tv/search/' + enc(m.title) },
+    { id: 'start', name: 'START', url: (m) => 'https://start.ru/search?q=' + enc(m.title, true) },
+  ];
+  function openWhere() {
+    const m = curDetail(); if (!m) return;
+    stopTrailer();
+    $('#where-for').textContent = `«${m.title}», ${m.type === 'series' ? 'сериал, ' : ''}${m.year}`;
+    $('#where-list').innerHTML = WHERE.map((s) => `<a class="list-row where-row" data-s="${s.id}" href="${esc(s.url(m))}" target="_blank" rel="noopener noreferrer"><span>${s.name}</span><svg class="out"><use href="#i-out"/></svg></a>`).join('');
+    openSheet($('#where'));
+  }
+  $('#d-where').addEventListener('click', openWhere);
+  $('#where-list').addEventListener('click', (e) => { if (e.target.closest('a')) { buzz(8); setTimeout(() => closeSheet('#where'), 250); } });
   $('#d-similar').addEventListener('click', (e) => { const t = e.target.closest('.tile'); if (t) { stopTrailer(); openDetail(Number(t.dataset.id), true); } });
 
   // ---------- Совпало! ----------
@@ -541,5 +561,5 @@
 
   // ---------- Старт ----------
   renderFilters(); renderDeck(true); renderLists(); renderPartner(); go('swipe'); readHash();
-  window.__kino = { state: () => S, deck, open: openDetail };
+  window.__kino = { state: () => S, deck, open: openDetail, where: WHERE };
 })();

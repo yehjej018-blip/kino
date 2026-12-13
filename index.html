@@ -31,6 +31,8 @@
     <symbol id="i-pair" viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.6"/><circle cx="15" cy="12" r="5.6"/></symbol>
     <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2.2"/><path d="M8.5 20.5h7"/><path d="M10.4 9v4.6l3.8-2.3Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M13.5 5H19v5.5M19 5l-8 8"/><path d="M17 14v4a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 5 18V9a1.5 1.5 0 0 1 1.5-1.5h4"/></symbol>
     <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4.5v15M3.8 16.3 7 19.5l3.2-3.2M17 19.5v-15M13.8 7.7 17 4.5l3.2 3.2"/></symbol>
     <symbol id="i-tab-swipe" viewBox="0 0 28 28"><rect x="7.5" y="4" width="13" height="20" rx="3"/><path d="M3.5 8.5v11M24.5 8.5v11"/></symbol>
     <symbol id="i-tab-pair" viewBox="0 0 28 28"><circle cx="10.5" cy="14" r="6.6"/><circle cx="17.5" cy="14" r="6.6"/></symbol>
@@ -146,6 +148,7 @@
             <button type="button" data-v="s"><svg><use href="#i-seen"/></svg><span>Смотрел</span></button>
             <button type="button" data-v="n"><svg><use href="#i-nope"/></svg><span>Мимо</span></button>
           </div>
+          <button type="button" class="where-btn" id="d-where" aria-haspopup="dialog" aria-controls="where"><svg class="where-ic"><use href="#i-tv"/></svg><span>Где смотреть</span><svg class="chev"><use href="#i-chev"/></svg></button>
           <div class="rate" id="d-rate" hidden>
             <p class="rate-h"><span>Моя оценка</span><b id="d-rate-val"></b></p>
             <div class="rate-row" id="d-rate-row" role="radiogroup" aria-label="Оценка от 1 до 10"></div>
@@ -158,6 +161,20 @@
             <div class="rail" id="d-similar"></div>
           </section>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Где смотреть -->
+  <div class="sheet-wrap" id="where" hidden>
+    <div class="sheet-scrim" data-close></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="where-h">
+      <div class="sheet-grab"><i></i></div>
+      <div class="sheet-pad">
+        <h2 id="where-h">Где смотреть</h2>
+        <p class="muted where-for" id="where-for"></p>
+        <div class="list where-list" id="where-list"></div>
+        <p class="foot muted">Откроется поиск, наличие зависит от сервиса</p>
       </div>
     </div>
   </div>

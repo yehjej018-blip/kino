@@ -197,6 +197,65 @@ test('жанр из детального экрана включает филь�
   expect((await item(page, await topId(page))).genres).toContain(g);
 });
 
+test('где смотреть: кнопка в шторке, лист сервисов, ссылки на поиск закодированы', async ({ page }) => {
+  // «Всё везде и сразу»: пробелы и ё; «Убийства в одном здании»: сериал с пробелами
+  const cases = [[50, 'Всё везде и сразу', 2022], [303, 'Убийства в одном здании', 2021]];
+  for (const [id, title, year] of cases) {
+    expect((await item(page, id)).title).toBe(title);
+    await page.evaluate((i) => window.__kino.open(i), id);
+    await expect(page.locator('#detail')).toHaveClass(/on/);
+    const btn = page.locator('#d-where');
+    await expect(btn).toBeVisible();
+    await expect(btn).toHaveText('Где смотреть');
+    await btn.click();
+    const w = page.locator('#where');
+    await expect(w).toHaveClass(/on/);
+    await expect(page.locator('#where-for')).toContainText(title);
+    await expect(w).toContainText('Откроется поиск, наличие зависит от сервиса');
+    const rows = page.locator('#where-list a');
+    await expect(rows).toHaveText(['Кинопоиск', 'Иви', 'Кион', 'Okko', 'START']);
+    const q = encodeURIComponent(title);
+    expect(q).not.toMatch(/[ ё]/);
+    const want = {
+      kp: 'https://www.kinopoisk.ru/index.php?kp_query=' + encodeURIComponent(title + ' ' + year),
+      ivi: 'https://www.ivi.ru/search/?ivi_search=' + q,
+      kion: 'https://kion.ru/search?searchValue=' + q,
+      okko: 'https://okko.tv/search/' + q,
+      start: 'https://start.ru/search?q=' + q,
+    };
+    for (const [s, href] of Object.entries(want)) {
+      const a = page.locator(`#where-list a[data-s="${s}"]`);
+      await expect(a).toHaveAttribute('href', href);
+      await expect(a).toHaveAttribute('target', '_blank');
+      await expect(a).toHaveAttribute('rel', /noopener/);
+      // обратное декодирование даёт исходное название
+      const u = new URL(href);
+      const got = s === 'okko' ? decodeURIComponent(u.pathname.split('/').pop() || '') : [...u.searchParams.values()][0];
+      expect(got).toBe(s === 'kp' ? title + ' ' + year : title);
+    }
+    // Esc закрывает только лист, шторка остаётся
+    await page.keyboard.press('Escape');
+    await expect(w).toBeHidden();
+    await expect(page.locator('#detail')).toHaveClass(/on/);
+    await closeSheet(page, '#detail');
+  }
+  // тап по сервису открывает новую вкладку с поиском (внешний сайт подменён заглушкой)
+  await page.context().route(/okko\.tv/, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '<title>okko stub</title>' }));
+  await page.evaluate(() => window.__kino.open(50));
+  await page.locator('#d-where').click();
+  await expect(page.locator('#where')).toHaveClass(/on/);
+  const [tab] = await Promise.all([page.waitForEvent('popup'), page.locator('#where-list a[data-s="okko"]').click()]);
+  expect(decodeURIComponent(tab.url())).toBe('https://okko.tv/search/Всё везде и сразу');
+  await tab.close();
+  await expect(page.locator('#where')).toBeHidden();
+  // закрытие шторки закрывает и лист
+  await page.locator('#d-where').click();
+  await expect(page.locator('#where')).toHaveClass(/on/);
+  await page.evaluate(() => document.querySelector('#detail .hero-close').click());
+  await expect(page.locator('#detail')).toBeHidden();
+  await expect(page.locator('#where')).toBeHidden();
+});
+
 test('трейлер: тап играет встроенный YouTube прямо в карточке и в шторке', async ({ page }) => {
   // первая карточка с трейлером
   for (let i = 0; i < 5 && !(await topCard(page).locator('[data-play]').count()); i++) await act(page, 'nope');
@@ -553,7 +612,7 @@ test('PWA: манифест, иконки и service worker новой верс�
   for (const i of m.icons) expect((await request.get('/' + i.src)).status()).toBe(200);
   expect((await request.get('/icons/apple-touch-icon.png')).status()).toBe(200);
   const sw = await (await request.get('/sw.js')).text();
-  expect(sw).toContain("'kino-v2'");
+  expect(sw).toContain("'kino-v3'");
   expect(sw).toContain("'kino-img-v2'");
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())), { timeout: 10000 }).toBe(true);
 });
